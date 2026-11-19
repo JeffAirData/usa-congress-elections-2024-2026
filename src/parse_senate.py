@@ -26,7 +26,7 @@ def parse_section(text: str, title: str) -> pd.DataFrame:
         m = re.search(r"^!\s*\[\[[^|\]]+\|([^\]]+)\]\]", blk.strip(), re.M)
         if not m:
             continue
-        if "Shading PVI" not in blk:  # header rows
+        if "Plainlist" not in blk:  # header rows have no candidate list
             continue
         inc = re.search(r"\{\{sortname\|[^}]*\}\}|^\|\s*\[\[[^\]]+\]\]\s*$", blk, re.M)
         inc_party = re.search(r"\{\{Party shading/(\w+)\}\}\s*\|\s*(\w+)", blk)
