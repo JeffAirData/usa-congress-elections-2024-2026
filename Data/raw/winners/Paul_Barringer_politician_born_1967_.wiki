@@ -1,0 +1,61 @@
+{{Short description|American attorney and politician}}
+{{Other people|Paul Barringer|Paul Barringer (disambiguation){{!}}Paul Barringer}}{{Use mdy dates|date=November 2026}}
+{{Infobox officeholder
+|name = Paul Barringer
+|image=Paul Barringer in meeting with Deborah Ross.png
+|caption = Barringer in 2026
+|state = [[North Carolina]]
+|district = {{ushr|NC|13|13th}}
+|term_start = January 3, 2027
+|term_end = 
+|succeeding = [[Brad Knott]]
+|predecessor = [[Brad Knott]]
+|successor = 
+|birth_name  = Paul Jehu Barringer III
+|birth_date = {{birth date and age|1967|7|7}}
+|birth_place = 
+|death_date = 
+|death_place = 
+|party = [[Democratic Party (United States)|Democratic]] (2025–present)
+| other_party        = [[Republican Party (United States)|Republican]] (before 2025)<ref>{{cite web|title=These Five Democrats Came Out of Nowhere in U.S. House Races. Who Are They?|url=https://greensborothread.com/news/politics/elections/democrats-congressional-delegation-house-north-carolina/|work=The Greensboro Thread|date=November 5, 2026|access-date=November 11, 2026}}</ref>
+|education = [[Davidson College]] ([[Bachelor of Arts|BA]])<br>[[Princeton University]] ([[Master of Public Administration|MPA]])<br>[[University of North Carolina, Chapel Hill]] ([[Juris Doctor|JD]])<br>[[Victoria University of Wellington]] ([[Master of Arts|MA]])
+| website            = {{url|https://paulbarringer.com|Campaign website}}
+}}
+'''Paul Jehu Barringer III''' (born July 7, 1967)<ref name="legistorm">{{cite web |title=Incoming Rep. Paul Barringer - Biography |url=https://www.legistorm.com/person/bio/552541/Paul_Jehu_Barringer_III.html |website=[[LegiStorm]] |language=en}}</ref> is an American attorney and politician from North Carolina.<ref>{{Cite news |last=Battaglia |first=Danielle |date=October 14, 2026 |title=Challenger for NC seat says Congress has given up too much power |url=https://www.newsobserver.com/news/politics-government/election/article317339469.html |work=[[News & Observer]]}}</ref> In the 2026 midterm election for [[North Carolina's 13th congressional district]], he defeated Republican incumbent [[Brad Knott]].<ref>{{Cite web |last=Zhu |first=Christine |date=2026-10-28 |title=Democrats see opening for Barringer in NC-13 race against freshman Republican Knott |url=https://ncnewsline.com/2026/10/28/democrats-see-opening-for-barringer-in-nc-13-race-against-freshman-republican-knott/ |access-date=2026-11-04 |website=[[NC Newsline]] |language=en-US}}</ref>
+
+==Early life==
+Barringer is from [[Sanford, North Carolina]] and is the son of Jane ({{nee}} Swindell) and Paul J. Barringer Jr.<ref>{{cite web|title=Concerns about health care and agriculture motivated Paul Barringer III to enter politics|url=https://www.sanfordherald.com/archives/concerns-about-health-care-and-agriculture-motivated-paul-barringer-iii-to-enter-politics/article_80a04293-ec7a-5935-930b-19a43213d3d8.html|last=Lett|first=Alexsandra|date=June 27, 2026|publisher=The Sanford Herald|access-date=September 2, 2026}}</ref><ref>{{cite web|title=Mother and father inspired Paul Jehu Barringer III to focus on service |url=https://www.sanfordherald.com/archives/mother-and-father-inspired-paul-jehu-barringer-iii-to-focus-on-service/article_dacb7bf3-eeaa-548c-a93a-4c4cea688700.html|publisher=The Sanford Herald|last=Lett|first=Alexsandra|date=June 20, 2026|access-date=November 6, 2026}}</ref> He has a bachelor's in environmental history from [[Davidson College]], a [[Master of Public Administration]] from the [[Princeton School of Public and International Affairs]], a [[Juris Doctor]] degree from the [[University of North Carolina School of Law]] and a master's in health policy from [[Victoria University of Wellington]] on a [[Rotary Scholarship]].<ref>{{Cite news |last=Battaglia |first=Danielle |date=February 18, 2026 |title=See where candidates for 13th US House District disagree with their own party |url=https://www.newsobserver.com/news/politics-government/election/article314549085.html |work=[[News & Observer]]}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+*{{C-SPAN|1013940}}
+
+{{s-start}}
+{{s-par|us-hs}}
+{{s-bef|before=[[Brad Knott]]}}
+{{s-ttl|title=Member of the [[List of United States representatives from North Carolina|U.S. House of Representatives]]<br>from [[North Carolina's 13th congressional district]]|years=Taking office 2027<!-- –present -->}}
+{{s-non|reason=Elect}}<!-- {{s-inc}} -->
+{{s-end}}
+
+<!-- {{NC-FedRep}}
+{{Current U.S. representatives}}
+{{USCongRep-start |congresses=120th–present [[United States Congress]] |state=[[North Carolina's congressional delegations|North Carolina]]}}
+{{USCongRep/NC/120}}
+{{USCongRep-end}} -->
+
+{{DEFAULTSORT:Barringer, Paul}}
+[[Category:1960s births]]
+[[Category:21st-century North Carolina politicians]]
+[[Category:21st-century United States representatives]]
+[[Category:Davidson College alumni]]
+[[Category:Democratic Party United States representatives from North Carolina]]
+[[Category:Living people]]
+[[Category:North Carolina Democrats]]
+[[Category:People from Sanford, North Carolina]]
+[[Category:Princeton School of Public and International Affairs alumni]]
+[[Category:University of North Carolina School of Law alumni]]
+[[Category:Victoria University of Wellington alumni]]
+[[Category:21st-century American lawyers]]
+[[Category:North Carolina lawyers]]

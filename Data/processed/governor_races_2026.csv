@@ -1,9 +1,9 @@
 state,incumbent,incumbent_party,winner,winner_party,called
 Alabama,Kay Ivey,R,Tommy Tuberville,R,True
-Alaska,Mike Dunleavy,R,,,False
+Alaska,Mike Dunleavy,R,Jonathan Kreiss-Tomkins,D,True
 Arizona,Katie Hobbs,D,Katie Hobbs,D,True
 Arkansas,Sarah Huckabee Sanders,R,Sarah Huckabee Sanders,R,True
-California,Gavin Newsom,D,,,False
+California,Gavin Newsom,D,Xavier Becerra,D,True
 Colorado,Jared Polis,D,Phil Weiser,D,True
 Connecticut,Ned Lamont,D,Ned Lamont,D,True
 Florida,Ron DeSantis,R,Byron Donalds,R,True
@@ -12,7 +12,7 @@ Hawaii,Josh Green,D,Josh Green,D,True
 Idaho,Brad Little,R,Brad Little,R,True
 Illinois,JB Pritzker,D,JB Pritzker,D,True
 Iowa,Kim Reynolds,R,Rob Sand,D,True
-Kansas,Laura Kelly,D,,,False
+Kansas,Laura Kelly,D,Cindy Holscher,D,True
 Maine,Janet Mills,D,Hannah Pingree,D,True
 Maryland,Wes Moore,D,Wes Moore,D,True
 Massachusetts,Maura Healey,D,Maura Healey,D,True
@@ -24,7 +24,7 @@ New Hampshire,Kelly Ayotte,R,Kelly Ayotte,R,True
 New Mexico,Michelle Lujan Grisham,D,Deb Haaland,D,True
 New York,Kathy Hochul,D,Kathy Hochul,D,True
 Ohio,Mike DeWine,R,Amy Acton,D,True
-Oklahoma,Kevin Stitt,R,,,False
+Oklahoma,Kevin Stitt,R,Mike Mazzei,R,True
 Oregon,Tina Kotek,D,Tina Kotek,D,True
 Pennsylvania,Josh Shapiro,D,Josh Shapiro,D,True
 Rhode Island,Dan McKee,D,Helena Foulkes,D,True

@@ -1,0 +1,114 @@
+{{Short description|American politician}}
+{{Infobox officeholder
+| name               = Jace Yarbrough
+| image              = Jace Yarbrough 120th (cropped).jpg
+| caption            = Yarbrough in 2026
+| state              = [[Texas]]
+| district           = {{ushr|TX|32|32nd}}
+| term_start         = January 3, 2027
+| term_end           = 
+| succeeding         = [[Julie Johnson (politician)|Julie Johnson]] (redistricted)
+| predecessor        = [[Julie Johnson (politician)|Julie Johnson]] (redistricted)
+| successor          = 
+| birth_name         = Jace Randall Yarbrough
+| birth_date         = {{birth month and age|1986|8}}
+| birth_place        = [[Stephenville, Texas]], U.S.
+| children           = 5
+| death_date         = 
+| death_place        = 
+| party              = [[Republican Party (United States)|Republican]]
+| education          = [[University of Texas, Austin]] ([[Bachelor of Arts|BA]])<br>[[Stanford University]] ([[Juris Doctor|JD]])
+| website            = {{url|jaceforcongress.com|Campaign website}}
+| allegiance         = {{flag|United States}}
+| service_years      = 
+| branch             = {{air force|United States}}
+| unit               = 
+| rank               = [[Major (United States)|Major]]
+| mawards            = 
+}}
+
+'''Jace Randall Yarbrough''' (born August 1986) is an American politician and attorney who is the [[U.S. representative]]-elect for [[Texas's 32nd congressional district]]. He is a [[Republican Party (United States)|Republican]]. He previously ran for the  [[Texas Senate]]'s 30th district in 2024, but lost in the Republican primary.<ref name="ballotpedia">{{cite web |url=https://ballotpedia.org/Jace_Yarbrough |title=Jace Yarbrough |website=Ballotpedia |access-date=January 15, 2026}}</ref><ref name="dallasnews">{{cite news |url=https://www.dallasnews.com/news/politics/2024/05/28/brent-hagenbuch-takes-early-lead-over-jace-yarbrough-in-gop-senate-runoff-for-north-texas/ |title=Brent Hagenbuch defeats Jace Yarbrough in GOP Senate runoff for North Texas |website=Dallas Morning News |date=May 29, 2024 |access-date=January 15, 2026}}</ref>
+
+== Early life and education ==
+Jace Randall Yarbrough was born in August 1986.<ref name="DMN Recommend">{{cite news |title=We recommend in the Republican primary for 32nd Congressional District |url=https://www.dallasnews.com/opinion/we-recommend/2026/02/12/we-recommend-in-the-republican-primary-for-32nd-congressional-district/ |access-date=November 12, 2026 |work=Dallas Morning News |date=February 12, 2026}}</ref> He was raised with his three younger siblings in [[Tuscola, Texas]], by his mother Darla Wynette Yarbrough and his father Randall H Yarbrough, and attended the [[University of Texas at Austin]]. He attended law school at [[Stanford University]], where he served as the president of the University's chapter of [[Federalist Society]].<ref name="Meet">{{cite web|last=Keating|first=Gina|date=February 15, 2024|title=Meet the Candidate: Jace Yarbrough for Texas Senate District 30|url=https://www.olneyenterprise.com/news/meet-candidate-jace-yarbrough-texas-senate-district-30|website=Olney Enterprise|access-date=November 5, 2026}}</ref><ref name="TheHill"/>
+
+== Career ==
+[[File:Joint Base Commander visits the US Air Force Honor Guard - Jace Yarbrough (cropped).jpg|thumb|Yarbrough in 2014]]
+He served as a developmental engineer in the [[United States Air Force|U.S. Air Force]] and is active in the [[United States Air Force Reserve|Air Force Reserves]].<ref name="Meet"/><ref name="TheHill"/>
+
+=== 2024 Texas state Senate campaign ===
+Yarbrough ran for the open seat in Texas Senate District 30 in 2024, which was vacated by retiring Senator Drew Springer. He received approximately 33% of the vote in the March Republican primary and advanced to a May runoff against [[Brent Hagenbuch]], who won the nomination.<ref name="ballotpedia"/><ref name="dallasnews"/><ref name="texastribune">{{cite news |url=https://www.texastribune.org/2024/04/24/texas-senate-runoff-brent-hagenbuch-jace-yarbrough/ |title=North Texas Senate runoff divides usual allies within GOP |website=Texas Tribune |date=April 24, 2024 |access-date=January 15, 2026}}</ref>
+
+== U.S. House of Representatives ==
+In 2026, Yarbrough ran for the [[United States House of Representatives]] in Texas's redrawn 32nd district. He defeated businessman Ryan Binkley in the Republican primary for the seat, and Democrat Dan Barrios in the general election.<ref name="TheHill">{{cite web |last1=Mancini |first1=Ryan |title=Yarbrough wins Texas House election for redistricted Julie Johnson seat |url=https://thehill.com/homenews/campaign/6134970-yarbrough-wins-texas-house-election/ |website=The Hill |date=November 4, 2026}}</ref>
+
+=== Elections ===
+{{Election box begin no change
+| title = 2026 election in Texas's 32nd congressional district<ref>{{cite web |title=Texas 32nd Congressional District Election Results |url=https://www.nytimes.com/interactive/2026/11/03/us/elections/results-texas-us-house-32.html |website=The New York Times}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| candidate = Jace Yarbrough
+| party = Republican Party (United States)
+| votes = 142,834
+| percentage = 51.5
+}}
+{{Election box candidate with party link no change
+| candidate = Dan Barrios
+| party = Democratic Party (United States)
+| votes = 134,781
+| percentage = 48.5
+}}
+{{Election box total no change
+| votes = 277,615
+| percentage = 100.0
+}}
+{{Election box gain with party link without swing
+ | winner     = Republican Party (US)
+ | loser      = Democratic Party (US)
+}}
+{{Election box end}}
+
+==Political positions==
+===Immigration===
+Following his election to Congress, Yarbrough told [[Fox News]] that he supported temporarily halting immigration because he believed it had gotten out of control. Yarbrough opposes [[chain migration]] and supports the deportation of all [[Illegal immigration to the United States|illegal immigrants]].<ref name="Dallas Express">{{cite web|date=November 15, 2026|title=3rd Texas County Denounces Sharia Law In Unanimous Vote|url=https://dallasexpress.com/state/3rd-texas-county-denounces-sharia-law-in-unanimous-vote/|website=The Dallas Express|access-date=November 15, 2026}}</ref><ref name="Fox News">{{cite web|last=Cirrone|first=James|date=November 13, 2026|title=Incoming GOP congressman backs halting all immigration to US, warns about Sharia law in Texas|url=https://www.foxnews.com/politics/incoming-gop-congressman-backs-halting-all-immigration-us-warns-sharia-law-texas|website=Fox News|access-date=November 15, 2026}}</ref> He has also advocated reducing access to [[Asylum in the United States|asylum]], arguing that refugees should go to the "closest, safest country that will take them".<ref name="WashTimes">{{cite web|last=Caldwell|first=George|date=November 30, 2026|title=Jace Yarbrough flipped a Dem-held House seat. Now he’s rallying GOP to hang tough on immigration|url=https://www.washingtontimes.com/news/2026/nov/30/jace-yarbrough-flipped-dem-held-house-seat-hes-rallying-gop-hang/|website=The Washington Times|access-date=November 30, 2026}}</ref> 
+
+Yarbrough has stated that he believes immigration should preserve the United States as an English-speaking and Christian nation, which he considers essential for a [[High-trust and low-trust societies|high-trust society]].<ref name="WashTimes"/> He has called for the repeal of the  [[Hart–Celler Act]].<ref name="TheHill"/>
+
+===Islam===
+Yarbrough has claimed that Texas is undergoing "[[Islamification]]" and has called for a nationwide ban on [[sharia]]. He has described sharia as incompatible with the Constitution and argued that it conflicts with the [[supremacy clause]].<ref name="Dallas Express"></ref><ref name="Fox News"></ref> He has stated he plans on joining the [[Sharia-Free America Caucus]] upon entering Congress. Yarbrough has also opposed plans to construct residential communities exclusively for Muslims near his district.<ref name="WashTimes"/>
+
+== Personal life ==
+Yarbrough founded a [[Classical education movement|classical]] Christian school in [[Denton, Texas]].<ref name="WashTimes"/> Yarbrough and his wife have 5 children.<ref name="Meet"/>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.jaceforcongress.com/}}
+* [https://ballotpedia.org/Jace_Yarbrough Ballotpedia profile]
+
+{{s-start}}
+{{s-par|us-hs}}
+{{s-bef|before=[[Julie Johnson (politician)|Julie Johnson]]<br>Redistricted}}
+{{s-ttl|title=Member of the [[List of United States representatives from Texas|U.S. House of Representatives]]<br>from [[Texas's 32nd congressional district]]|years=Taking office 2027<!-- –present -->}}
+{{s-non|reason=Elect}}<!-- {{s-inc}} -->
+{{s-end}}
+
+<!-- {{TX-FedRep}}
+{{Current U.S. representatives}}
+{{USCongRep-start |congresses=120th–present [[United States Congress]] |state=[[Texas's congressional delegations|Texas]]}}
+{{USCongRep/TX/120}}
+{{USCongRep-end}} -->
+
+{{DEFAULTSORT:Yarbrough, Jace}}
+[[Category:1980s births]]
+[[Category:21st-century Texas politicians]]
+[[Category:21st-century United States representatives]]
+[[Category:American lawyers]]
+[[Category:Living people]]
+[[Category:Republican Party United States representatives from Texas]]
+[[Category:Texas Republicans]]
+[[Category:Stanford Law School alumni]]
+[[Category:University of Texas at Austin alumni]]
+[[Category:United States Air Force reservists]]
+[[Category:1986 births]]

@@ -25,7 +25,7 @@ SEATS = {"AL": 7, "AK": 1, "AZ": 9, "AR": 4, "CA": 52, "CO": 8, "CT": 5, "DE": 1
          "OR": 6, "PA": 17, "RI": 2, "SC": 7, "SD": 1, "TN": 9, "TX": 38, "UT": 4, "VT": 1, "VA": 11, "WA": 10, "WV": 2,
          "WI": 8, "WY": 1}
 DIST_RE = re.compile(r"^!.*?\{\{ushr\|([A-Z]{2})\|([A-Za-z0-9]+)\|X\}\}", re.M)
-AYE_RE = re.compile(r"\{\{aye\}\}\s*(.*?)\s*\(([^()]*(?:\([^()]*\))?[^()]*)\)\s*(?:[\d.,]+\s*%)?\s*$", re.I)
+AYE_RE = re.compile(r"\{\{aye\}\}\s*(.*?)\s*\(([^()]*(?:\([^()]*\))?[^()]*)\)\s*(?:[\d.,]+\s*%|'*(?:Uncontested|Unopposed)'*)?\s*$", re.I)
 
 
 def clean(s: str) -> str:
@@ -72,6 +72,8 @@ def parse(path: Path) -> pd.DataFrame:
             inc_parties = [party_code(p) for p in party_cells]
             winner = winner_party = winner_link = None
             for line in blk.splitlines():
+                # footnotes after the party (e.g. a Working Families endorsement) would hide the vote share
+                line = re.sub(r"\{\{efn[^{}]*\}\}|<ref[^>]*/>|<ref[^>]*>.*?</ref>", "", line)
                 mm = AYE_RE.search(line)
                 if mm:
                     winner, winner_party = clean(mm.group(1)), party_code(mm.group(2)) or clean(mm.group(2))
@@ -85,6 +87,11 @@ def parse(path: Path) -> pd.DataFrame:
                              notes=notes, new_seat=new_seat, winner=winner, winner_party=winner_party, winner_link=winner_link, called=winner is not None,
                              label=(f"{label.group(1)} {label.group(2)}" if label else None)))
     df = pd.DataFrame(rows)
+    # a few rows lack the article's "gain" label (e.g. MN-1 in 2026): when one incumbent's party lost the seat, label it
+    names = {"D": "Democratic", "R": "Republican"}
+    miss = df.label.isna() & df.called & df.incumbent_parties.isin(["D", "R"]) & df.winner_party.isin(["D", "R"]) \
+        & (df.incumbent_parties != df.winner_party)
+    df.loc[miss, "label"] = df.loc[miss, "winner_party"].map(names) + " gain"
     counts = df.groupby("state").size()
     bad = {s: (int(counts.get(s, 0)), n) for s, n in SEATS.items() if counts.get(s, 0) != n}
     if bad:

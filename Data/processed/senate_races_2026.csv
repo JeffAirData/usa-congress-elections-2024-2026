@@ -1,6 +1,6 @@
 race,incumbent,incumbent_party,winner,winner_party,called
 Alabama,Tommy Tuberville,R,Barry Moore,R,True
-Alaska,Dan Sullivan,R,,,False
+Alaska,Dan Sullivan,R,Mary Peltola,D,True
 Arkansas,Tom Cotton,R,Tom Cotton,R,True
 Colorado,John Hickenlooper,D,John Hickenlooper,D,True
 Delaware,Chris Coons,D,Chris Coons,D,True
@@ -13,9 +13,9 @@ Kentucky,Mitch McConnell,R,Andy Barr,R,True
 Louisiana,Bill Cassidy,R,Julia Letlow,R,True
 Maine,Susan Collins,R,Troy Jackson,D,True
 Massachusetts,Ed Markey,D,Ed Markey,D,True
-Michigan,Gary Peters,D,,,False
+Michigan,Gary Peters,D,Abdul El-Sayed,D,True
 Minnesota,Tina Smith,D,Peggy Flanagan,D,True
-Mississippi,Cindy Hyde-Smith,R,,,False
+Mississippi,Cindy Hyde-Smith,R,Scott Colom,D,True
 Montana,Steve Daines,R,Kurt Alme,R,True
 Nebraska,Pete Ricketts,R,Pete Ricketts,R,True
 New Hampshire,Jeanne Shaheen,D,Chris Pappas,D,True

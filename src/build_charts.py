@@ -1,7 +1,7 @@
 """Build the static charts (PNG) and the data file of the interactive page, in Portuguese and English.
 
-Democrats are always blue and Republicans always red; other parties and uncalled races are grey.
-Titles and numbers are computed from Data/processed, never typed in. 2026 numbers are provisional.
+Democrats are always blue and Republicans always red; other parties are grey.
+Titles and numbers are computed from Data/processed, never typed in. 2026 numbers are final (Dec 13, 2026).
 """
 from __future__ import annotations
 
@@ -64,8 +64,8 @@ def img_dir() -> Path:
 
 def source(fig, extra: str = "") -> None:
     fig.text(0.01, 0.01, t("Fonte: ", "Source: ") + extra + t(
-        " · Resultados de 2026 parciais (5/11/2026), só para comparação. github.com/JeffAirData",
-        " · 2026 results are provisional (Nov 5, 2026), for comparison only. github.com/JeffAirData"),
+        " · Resultado final de 2026 (atualizado em 13/12/2026). github.com/JeffAirData",
+        " · Final 2026 results (updated Dec 13, 2026). github.com/JeffAirData"),
         fontsize=8.5, color=MUTED, ha="left", va="bottom")
 
 
@@ -117,7 +117,7 @@ def chart_national(s: dict) -> None:
                t("antes da eleição", "before the election"))]
     for ax, (title, before, after, maj, before_label) in zip(axes, blocks):
         total = before["D"] + before["R"] + before["open"]
-        for y, d, lab in [(1, before, before_label), (0, after, t("2026, parcial", "2026, provisional"))]:
+        for y, d, lab in [(1, before, before_label), (0, after, t("eleição de 2026", "2026 election"))]:
             left = 0
             for k, c in (("D", DEM), ("open", OPEN), ("R", REP)):
                 if d[k]:
@@ -139,8 +139,7 @@ def chart_national(s: dict) -> None:
         ax.set_ylim(-0.5, 1.7)
         ax.axis("off")
     fig.legend(handles=[Patch(color=DEM, label=t("Democratas", "Democrats")),
-                        Patch(color=REP, label=t("Republicanos", "Republicans")),
-                        Patch(color=OPEN, label=t("sem resultado ainda", "not yet called"))],
+                        Patch(color=REP, label=t("Republicanos", "Republicans"))],
                loc="upper left", ncol=3, frameon=False, fontsize=10, bbox_to_anchor=(0.005, 0.955))
     fig.suptitle(t("Democratas viram a Câmara, o Senado e os governos estaduais",
                    "Democrats flip the House, the Senate and the governorships"),
@@ -187,8 +186,8 @@ def chart_states() -> None:
     nd, nr = int(st.D.sum()), int(st.R.sum())
     ax.set_title(t(f"{nd} cadeiras passaram para os Democratas e {nr} para os Republicanos",
                    f"{nd} seats flipped to Democrats and {nr} to Republicans"), loc="left", fontsize=14, fontweight="bold", pad=26)
-    ax.text(0, 1.015, t(f"Em {int((st.D > 0).sum())} estados. Inclui cadeiras de mapas redesenhados. Ainda há {int(h.called.eq(False).sum())} cadeiras em aberto.",
-                        f"In {int((st.D > 0).sum())} states. Includes seats on redrawn maps. {int(h.called.eq(False).sum())} seats are still uncalled."),
+    ax.text(0, 1.015, t(f"Em {int((st.D > 0).sum())} estados. Inclui cadeiras de mapas redesenhados.",
+                        f"In {int((st.D > 0).sum())} states. Includes seats on redrawn maps."),
             transform=ax.transAxes, fontsize=9.5, color=INK_2)
     ax.legend(handles=[Patch(color=DEM, label=t("ganhas pelos Democratas", "won by Democrats")),
                        Patch(color=REP, label=t("ganhas pelos Republicanos", "won by Republicans"))],
@@ -200,7 +199,7 @@ def chart_states() -> None:
 
 
 def chart_midterms(s: dict) -> None:
-    """Seats won or lost by the president's party in every midterm since 1946, 2026 as a provisional range."""
+    """Seats won or lost by the president's party in every midterm since 1946, 2026 included."""
     from house_history import MIDTERM_PRESIDENT
     pdv = pd.read_csv(DATA / "house_party_divisions.csv").set_index("election")
     rows = []
@@ -211,17 +210,13 @@ def chart_midterms(s: dict) -> None:
     df = pd.DataFrame(rows)
     df.to_csv(DATA / "midterm_president_party_change.csv", index=False)
     now = s["house_2026"]["R"] - s["house_2024"]["R"]
-    best = now + s["house_2026"]["open"]
     fig, ax = plt.subplots(figsize=(11, 5.6))
     ax.bar(df.year, df.change, color=[DEM if p == "D" else REP for p in df.party], width=2.6)
-    ax.bar([2026], [best], color=REP, width=2.6, alpha=0.95)
-    ax.bar([2026], [now - best], bottom=[best], color=REP, width=2.6, alpha=0.35, hatch="////", edgecolor=SURFACE)
+    ax.bar([2026], [now], color=REP, width=2.6, edgecolor=INK, linewidth=1.2)
     for _, r in df.iterrows():
         ax.text(r.year, r.change + (1.5 if r.change >= 0 else -1.5), fmt_change(r.change), ha="center",
                 va="bottom" if r.change >= 0 else "top", fontsize=8.5, color=INK_2)
-    ax.text(2026, now - 2, t(f"de {best} a {now}:\n{s['house_2026']['R']} já eleitos,\n{s['house_2026']['open']} em aberto",
-                             f"{best} to {now}:\n{s['house_2026']['R']} called,\n{s['house_2026']['open']} uncalled"),
-            ha="center", va="top", fontsize=8.5, color=REP, fontweight="bold")
+    ax.text(2026, now - 1.5, fmt_change(now), ha="center", va="top", fontsize=9.5, color=REP, fontweight="bold")
     ax.axhline(0, color=INK, lw=0.8)
     worst = df.loc[df.change.idxmin()]
     ax.set_title(t("Em eleições de meio de mandato, o partido do presidente quase sempre perde cadeiras",
@@ -246,17 +241,16 @@ def chart_midterms(s: dict) -> None:
 
 
 def chart_house_history(s: dict) -> None:
-    """Democratic and Republican seats at the start of every Congress since 1913, 2027 provisional."""
+    """Democratic and Republican seats at the start of every Congress since 1913, 2027 from the 2026 election."""
     pdv = pd.read_csv(DATA / "house_party_divisions.csv")
     fig, ax = plt.subplots(figsize=(11, 5))
     ax.plot(pdv.start_year, pdv.D, color=DEM, lw=2.2)
     ax.plot(pdv.start_year, pdv.R, color=REP, lw=2.2)
-    h, o = s["house_2026"], s["house_2026"]["open"]
+    h = s["house_2026"]
     for k, c in (("D", DEM), ("R", REP)):
         ax.plot([2025, 2027], [pdv.iloc[-1][k], h[k]], color=c, lw=2.2, ls=(0, (2, 1.5)))
-        ax.vlines(2027, h[k], h[k] + o, color=c, lw=5, alpha=0.3)
         ax.scatter([2027], [h[k]], color=c, s=30, zorder=3)
-        ax.text(2028.2, h[k] + o / 2, f"{h[k]}–{h[k] + o}", va="center", fontsize=9.5, color=c, fontweight="bold")
+        ax.text(2028.2, h[k], f"{h[k]}", va="center", fontsize=9.5, color=c, fontweight="bold")
     ax.axhline(218, color=INK, lw=0.8, ls=(0, (2, 2)))
     ax.text(2033.5, 222, t("maioria: 218", "majority: 218"), fontsize=9, color=INK_2, ha="right")
     ax.set_xlim(1911, 2034)
@@ -288,11 +282,10 @@ def chart_diversity_series() -> None:
         e24, e26 = int(g26.loc[g, "elected_2024"]), int(g26.loc[g, "at_least_2026"])
         ax.scatter([2025], [e24], color=INK, s=26, zorder=3)
         ymax = max(d.House.max(), e24, e26)
-        n26 = t("sem lista", "no list") if g == "black" else f"≥{e26}"
+        n26 = f"≥{e26}"
         ax.text(0, 1.0, t(f"eleitos: {e24} em 2024 · {n26} em 2026", f"elected: {e24} in 2024 · {n26} in 2026"),
                 transform=ax.transAxes, fontsize=9, color=INK_2, va="bottom")
-        if g != "black":
-            ax.scatter([2027], [e26], color=DEM, s=34, zorder=3)
+        ax.scatter([2027], [e26], color=DEM, s=34, zorder=3)
         ax.set_title(t(*GROUP_NAMES[g]), loc="left", fontsize=12, fontweight="bold", pad=20)
         ax.set_xlim(1943, 2031)
         ax.set_ylim(0, ymax * 1.25 + 1)
@@ -324,14 +317,10 @@ def chart_groups_2024_2026() -> None:
         ax.text(r.elected_2024 + 1, i + 0.2, t(f"{r.elected_2024} eleitos em 2024", f"{r.elected_2024} elected in 2024"),
                 va="center", fontsize=9, color=INK_2)
         ax.barh(i - 0.2, r.reelected, height=0.36, color=INK_2)
-        if k != "black":
-            ax.barh(i - 0.2, r.new_identified, left=r.reelected, height=0.36, color=DEM)
+        ax.barh(i - 0.2, r.new_identified, left=r.reelected, height=0.36, color=DEM)
         ax.barh(i - 0.2, r.uncalled, left=r.reelected + r.new_identified, height=0.36, color=OPEN, hatch="////",
                 edgecolor=SURFACE)
-        if k == "black":
-            label = t(f"2026: {r.reelected} reeleitos; novatos ainda sem lista", f"2026: {r.reelected} re-elected; no list of new members yet")
-            end_x = r.reelected
-        else:
+        if True:
             label = (t(f"2026: {r.reelected} reeleitos + {r.new_identified} " + ("novato" if r.new_identified == 1 else "novatos"),
                        f"2026: {r.reelected} re-elected + {r.new_identified} new")
                      + (t(f" + {r.uncalled} em aberto", f" + {r.uncalled} uncalled") if r.uncalled else ""))
@@ -346,9 +335,9 @@ def chart_groups_2024_2026() -> None:
     ax.legend(handles=[Patch(color=GRID, label=t("eleitos em 2024", "elected in 2024")),
                        Patch(color=INK_2, label=t("reeleitos em 2026", "re-elected in 2026")),
                        Patch(color=DEM, label=t("novatos já identificados", "first-time winners identified")),
-                       Patch(facecolor=OPEN, hatch="////", edgecolor=SURFACE, label=t("disputa em aberto", "race uncalled"))],
+                       ],
               loc="lower right", frameon=False, fontsize=9)
-    ax.set_title(t("Câmara: quem foi eleito em 2024 e o que já se sabe de 2026", "House: elected in 2024 and what is known of 2026"),
+    ax.set_title(t("Câmara: quem foi eleito em 2024 e em 2026", "House: elected in 2024 and in 2026"),
                  loc="left", fontsize=14, fontweight="bold", pad=24)
     ax.text(0, 1.02, t("Novatos só entram quando uma fonte os identifica pelo nome. Nada é deduzido.",
                        "First-time winners count only when a source names them. Nothing is inferred."),

@@ -28,6 +28,14 @@ def fn(n: int) -> str:
     return f'<sup class="fn"><a href="#nota-{n}" id="ref-{n}">{n}</a></sup>'
 
 
+UPDATED_PT, UPDATED_EN = "13 de dezembro de 2026", "December 13, 2026"
+ACCESS_PT, ACCESS_EN = "13 dez. 2026", "Dec. 13, 2026"
+
+
+def ordinal(n: int) -> str:
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
 def lst(items, lang):
     names = [PT_STATES.get(i, i) if lang == "pt" else i for i in items]
     sep, last = (", ", " e ") if lang == "pt" else (", ", " and ")
@@ -39,11 +47,15 @@ def texts(lang: str) -> dict:
     g = pd.read_csv(DATA / "house_groups_2024_2026.csv").set_index("group")
     h24, h26, sb, s26, gb, g26, w = (s["house_2024"], s["house_2026"], s["senate_before"], s["senate_2026"],
                                     s["gov_before"], s["gov_2026"], s["women"])
-    loss_min, loss_max = h24["R"] - h26["R"] - h26["open"], h24["R"] - h26["R"]
     pt = lang == "pt"
     mid = pd.read_csv(DATA / "midterm_president_party_change.csv")
     n_mid, n_loss = len(mid), int((mid.change < 0).sum())
     worst = mid.loc[mid.change.idxmin()]
+    loss = h24["R"] - h26["R"]
+    rank = int((-mid.change > loss).sum()) + 1  # 1 = the biggest loss since 1946
+    gw = pd.read_csv(DATA / "house_winners_2026_gender.csv")
+    new_w = gw[(gw.gender == "F") & gw.new_member].winner_party.value_counts()
+    nat_new = g.loc["native", "new_names"].split("; ")
     T = {}
     T["lang"] = "pt-BR" if pt else "en"
     T["title"] = "Eleições nos EUA: Congresso e governadores, 2024 x 2026" if pt else "U.S. elections: Congress and governors, 2024 vs 2026"
@@ -52,35 +64,33 @@ def texts(lang: str) -> dict:
     T["img"] = "img/"
     T["leg_d"], T["leg_r"] = ("Democratas", "Republicanos") if pt else ("Democrats", "Republicans")
     T["data"] = "../data.json" if pt else "data.json"
-    T["warn"] = (f"<strong>Resultados parciais.</strong>{fn(1)} Retrato de 5 de novembro de 2026, dois dias depois da eleição: "
-                 f"{h26['open']} cadeiras da Câmara, {s26['open']} do Senado e {g26['open']} governos ainda sem vencedor. "
-                 f"Os números servem para comparar, não são definitivos." if pt else
-                 f"<strong>Provisional results.</strong>{fn(1)} A snapshot from November 5, 2026, two days after the election: "
-                 f"{h26['open']} House seats, {s26['open']} Senate seats and {g26['open']} governorships still uncalled. "
-                 f"The numbers are for comparison and are not final.")
-    T["lead"] = (f"Os Democratas passaram de {h24['D']} para pelo menos {h26['D']} cadeiras na Câmara, "
+    T["warn"] = (f"<strong>Resultado final.</strong>{fn(1)} Todas as {h26['D'] + h26['R']} cadeiras da Câmara, as 35 disputas do Senado "
+                 f"e os 36 governos têm vencedor. Dados atualizados em {UPDATED_PT}." if pt else
+                 f"<strong>Final results.</strong>{fn(1)} All {h26['D'] + h26['R']} House seats, all 35 Senate races and all 36 "
+                 f"governorships have a winner. Data updated {UPDATED_EN}.")
+    T["lead"] = (f"Os Democratas passaram de {h24['D']} para {h26['D']} cadeiras na Câmara, "
                  f"de {sb['D']} para {s26['D']} no Senado e de {gb['D']} para {g26['D']} governos estaduais. "
                  f"Comparei com a eleição de 2024 e com a série histórica desde 1913." if pt else
-                 f"Democrats went from {h24['D']} to at least {h26['D']} House seats, from {sb['D']} to {s26['D']} "
+                 f"Democrats went from {h24['D']} to {h26['D']} House seats, from {sb['D']} to {s26['D']} "
                  f"in the Senate and from {gb['D']} to {g26['D']} governorships. I compared them with the 2024 election "
                  f"and with the historical series since 1913.")
     T["h_parties"] = "1. Câmara, Senado e governadores" if pt else "1. House, Senate and governors"
     T["p_parties"] = (
         f"<ul><li><strong>Câmara:</strong> {h24['D']} D x {h24['R']} R em 2024; agora {h26['D']} D x {h26['R']} R, "
-        f"com {h26['open']} em aberto. A maioria é 218: os Democratas já a têm.</li>"
+        f"A maioria é 218.</li>"
         f"<li><strong>Senado:</strong> {sb['D']} D x {sb['R']} R antes da eleição (os dois independentes votam com os Democratas); "
         f"agora {s26['D']} D x {s26['R']} R. Passaram para os Democratas: {lst(s['senate_flips_to_D'], lang)}. "
-        f"Em aberto: {lst(s['senate_open'], lang)}.</li>"
+        f"</li>"
         f"<li><strong>Governadores:</strong> {gb['D']} D x {gb['R']} R antes; agora {g26['D']} D x {g26['R']} R. "
-        f"Viraram para os Democratas: {lst(s['gov_flips_to_D'], lang)}. Em aberto: {lst(s['gov_open'], lang)}.</li></ul>"
+        f"Viraram para os Democratas: {lst(s['gov_flips_to_D'], lang)}.</li></ul>"
         if pt else
         f"<ul><li><strong>House:</strong> {h24['D']} D vs {h24['R']} R in 2024; now {h26['D']} D vs {h26['R']} R, "
-        f"with {h26['open']} uncalled. A majority is 218: Democrats already have it.</li>"
+        f"A majority is 218.</li>"
         f"<li><strong>Senate:</strong> {sb['D']} D vs {sb['R']} R before the election (both independents caucus with Democrats); "
         f"now {s26['D']} D vs {s26['R']} R. Flipped to Democrats: {lst(s['senate_flips_to_D'], lang)}. "
-        f"Uncalled: {lst(s['senate_open'], lang)}.</li>"
+        f"</li>"
         f"<li><strong>Governors:</strong> {gb['D']} D vs {gb['R']} R before; now {g26['D']} D vs {g26['R']} R. "
-        f"Flipped to Democrats: {lst(s['gov_flips_to_D'], lang)}. Uncalled: {lst(s['gov_open'], lang)}.</li></ul>")
+        f"Flipped to Democrats: {lst(s['gov_flips_to_D'], lang)}.</li></ul>")
     T["h_states"] = "2. Estado por estado" if pt else "2. State by state"
     T["p_states"] = (f"{s['house_flips_to_D']} cadeiras passaram para os Democratas e {s['house_flips_to_R']} para os Republicanos. "
                      f"Vários estados redesenharam os distritos entre 2025 e 2026, por isso a comparação é pela bancada de cada estado "
@@ -91,101 +101,142 @@ def texts(lang: str) -> dict:
     T["pick"] = "Escolha um estado" if pt else "Pick a state"
     T["h_history"] = "3. A série histórica" if pt else "3. The historical series"
     T["p_history"] = (f"De 1946 a 2022, o partido do presidente perdeu cadeiras na Câmara em {n_loss} de {n_mid} eleições de meio de mandato. "
-                      f"A maior perda foi a de {int(worst.year)}: {-int(worst.change)} cadeiras. Em 2026, os Republicanos perdem entre {loss_min} e {loss_max}, "
-                      f"dependendo das {h26['open']} cadeiras em aberto. Se a perda passar de {-int(worst.change)}, será a maior desde 1946." if pt else
+                      f"A maior perda foi a de {int(worst.year)}: {-int(worst.change)} cadeiras. Em 2026, os Republicanos perderam {loss}, "
+                      f"a {rank}ª maior perda desde 1946." if pt else
                       f"From 1946 to 2022 the president's party lost House seats in {n_loss} of {n_mid} midterms. The biggest loss was in "
-                      f"{int(worst.year)}: {-int(worst.change)} seats. In 2026 Republicans lose between {loss_min} and {loss_max}, depending on the "
-                      f"{h26['open']} uncalled seats. A loss above {-int(worst.change)} would be the biggest since 1946.")
+                      f"{int(worst.year)}: {-int(worst.change)} seats. In 2026 Republicans lost {loss}, the {ordinal(rank)} biggest loss since 1946.")
     T["h_div"] = ("4. Mulheres, negros, hispânicos, indígenas e LGBTQ+" if pt else "4. Women, Black, Hispanic, Native American and LGBTQ+ members") + fn(2)
     T["p_div"] = (
         f"<ul><li><strong>Mulheres:</strong> {g.loc['women','elected_2024']} eleitas para a Câmara em 2024 e pelo menos "
-        f"{g.loc['women','at_least_2026']} em 2026, com {h26['open']} cadeiras em aberto. A mudança está nos partidos: "
+        f"{g.loc['women','at_least_2026']} em 2026. A mudança está nos partidos: "
         f"as democratas passaram de {w['D_2024']} para {w['D_2026']}; as republicanas, de {w['R_2024']} para {w['R_2026']}. "
-        f"As {g.loc['women','new_identified']} novatas já confirmadas são todas democratas.</li>"
+        f"Das {g.loc['women','new_identified']} novatas, {new_w.get('D', 0)} são democratas e {new_w.get('R', 0)} republicana{'s' if new_w.get('R', 0) != 1 else ''}.</li>"
         f"<li><strong>Hispânicos:</strong> {g.loc['hispanic','elected_2024']} em 2024 e pelo menos {g.loc['hispanic','at_least_2026']} em 2026, "
-        f"com {g.loc['hispanic','new_identified']} novatos.{fn(4)}</li>"
+        f"com {g.loc['hispanic','new_identified']} novatos, entre eles Denise Powell, primeira pessoa hispânica de Nebraska no Congresso.</li>"
         f"<li><strong>Indígenas:</strong> {g.loc['native','elected_2024']} na Câmara em 2024 e {g.loc['native','at_least_2026']} em 2026, "
-        f"com Claire Valdez (Nova York). No Senado, Peggy Flanagan (Minnesota) será a primeira mulher indígena eleita senadora.</li>"
+        f"com {lst(nat_new, lang)}. No Senado, Peggy Flanagan (Minnesota) e Mary Peltola (Alasca) são as primeiras mulheres indígenas eleitas senadoras.</li>"
         f"<li><strong>LGBTQ+:</strong> {g.loc['lgbtq','elected_2024']} na Câmara no início de 2025 e pelo menos "
         f"{g.loc['lgbtq','at_least_2026']} em 2026. No Senado, Chris Pappas (New Hampshire) é o primeiro homem abertamente gay eleito "
         f"senador e se junta a Tammy Baldwin.{fn(3)}</li>"
-        f"<li><strong>Negros:</strong> {g.loc['black','elected_2024']} eleitos em 2024; {g.loc['black','reelected']} foram reeleitos. "
-        f"Ainda não há lista dos novatos. A imprensa destaca Melat Kiros, primeira congressista negra do Colorado, e Juliana Stratton, "
-        f"eleita senadora por Illinois.{fn(3)}</li></ul>"
+        f"<li><strong>Negros:</strong> {g.loc['black','elected_2024']} eleitos em 2024 e pelo menos {g.loc['black','at_least_2026']} em 2026: "
+        f"{g.loc['black','reelected']} reeleitos e {g.loc['black','new_identified']} novatos, entre eles Melat Kiros, primeira congressista "
+        f"negra do Colorado. No Senado, Juliana Stratton (Illinois) e Scott Colom (Mississippi) foram eleitos.</li></ul>"
         if pt else
         f"<ul><li><strong>Women:</strong> {g.loc['women','elected_2024']} elected to the House in 2024 and at least "
-        f"{g.loc['women','at_least_2026']} in 2026, with {h26['open']} seats uncalled. The change is in the parties: "
+        f"{g.loc['women','at_least_2026']} in 2026. The change is in the parties: "
         f"Democratic women went from {w['D_2024']} to {w['D_2026']}; Republican women from {w['R_2024']} to {w['R_2026']}. "
-        f"All {g.loc['women','new_identified']} first-time women confirmed so far are Democrats.</li>"
+        f"Of the {g.loc['women','new_identified']} first-time women, {new_w.get('D', 0)} are Democrats and {new_w.get('R', 0)} "
+        f"{'is a Republican' if new_w.get('R', 0) == 1 else 'are Republicans'}.</li>"
         f"<li><strong>Hispanic Americans:</strong> {g.loc['hispanic','elected_2024']} in 2024 and at least {g.loc['hispanic','at_least_2026']} "
-        f"in 2026, with {g.loc['hispanic','new_identified']} first-time winners.{fn(4)}</li>"
+        f"in 2026, with {g.loc['hispanic','new_identified']} first-time winners, among them Denise Powell, Nebraska's first Hispanic member of Congress.</li>"
         f"<li><strong>Native Americans:</strong> {g.loc['native','elected_2024']} in the House in 2024 and {g.loc['native','at_least_2026']} in 2026, "
-        f"with Claire Valdez (New York). In the Senate, Peggy Flanagan (Minnesota) will be the first Native American woman elected senator.</li>"
+        f"with {lst(nat_new, lang)}. In the Senate, Peggy Flanagan (Minnesota) and Mary Peltola (Alaska) are the first Native American women elected senators.</li>"
         f"<li><strong>LGBTQ+:</strong> {g.loc['lgbtq','elected_2024']} in the House at the start of 2025 and at least "
         f"{g.loc['lgbtq','at_least_2026']} in 2026. In the Senate, Chris Pappas (New Hampshire) is the first openly gay man elected "
         f"senator and joins Tammy Baldwin.{fn(3)}</li>"
-        f"<li><strong>Black Americans:</strong> {g.loc['black','elected_2024']} elected in 2024; {g.loc['black','reelected']} were re-elected. "
-        f"There is no list of first-time winners yet. The press highlights Melat Kiros, Colorado's first Black congresswoman, "
-        f"and Juliana Stratton, elected senator for Illinois.{fn(3)}</li></ul>")
+        f"<li><strong>Black Americans:</strong> {g.loc['black','elected_2024']} elected in 2024 and at least {g.loc['black','at_least_2026']} "
+        f"in 2026: {g.loc['black','reelected']} re-elected and {g.loc['black','new_identified']} first-time winners, among them Melat Kiros, "
+        f"Colorado's first Black congresswoman. In the Senate, Juliana Stratton (Illinois) and Scott Colom (Mississippi) were elected.</li></ul>")
     back = lambda n: f' <a href="#ref-{n}" class="back" aria-label="{"voltar ao texto" if pt else "back to text"}">↩</a>'
     ap = f"{h24['R']} x {h24['D']}" if pt else f"{h24['R']} vs {h24['D']}"
     T["notes"] = "".join(f'<li id="nota-{i}">{txt}{back(i)}</li>' for i, txt in enumerate((
         [f"A fonte dos resultados de 2026 é a Wikipedia, que cita AP, Decision Desk HQ e as secretarias estaduais de eleição; "
-         f"a revisão de 5 nov. 2026 está guardada em <code>Data/raw/</code>. A AP bloqueia leitura automática. Para 2024, o mesmo "
-         f"método reproduz exatamente o resultado oficial ({ap}, Republicanos x Democratas). Nas cadeiras já decididas, os números "
-         f"da Câmara estão um pouco à frente do placar da AP de 5 nov. 2026, às 9h10 (horário de Brasília): 240 D x 147 R. "
+         f"a revisão de {ACCESS_PT} está guardada em <code>Data/raw/</code>. Para 2024, o mesmo método reproduz exatamente o "
+         f"resultado oficial ({ap}, Republicanos x Democratas). Para 2026, os totais conferem com a apuração da AP de "
+         f"{ACCESS_PT}, às 19h11 (horário de Brasília): Câmara {h26['D']} D x {h26['R']} R e Senado {s26['D']} D x {s26['R']} R. "
          f"WIKIPEDIA. <em>2026 United States House of Representatives elections</em>. Disponível em: "
-         f"https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections. Acesso em: 5 nov. 2026.",
+         f"https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections. Acesso em: {ACCESS_PT}.",
          "Os números de diversidade de 2026 são mínimos, não totais: um novato só entra quando alguma fonte o nomeia. O gênero "
          f"dos novatos vem dos pronomes do artigo de cada um na Wikipedia; {w['unknown']} vencedores sem artigo ficaram de fora. "
          "Nada é deduzido pelo primeiro nome.",
-         "Informações obtidas só na imprensa, ainda a conferir: os quatro novatos LGBTQ+ e Melat Kiros como primeira congressista "
-         "negra do Colorado. WASHINGTON BLADE. <em>Record number of LGBTQ lawmakers elected to Congress in midterms</em>. 4 nov. 2026. "
+         "Os quatro novatos LGBTQ+ vêm só da imprensa: a lista da Wikipedia ainda não tem seção de deputados eleitos. "
+         "WASHINGTON BLADE. <em>Record number of LGBTQ lawmakers elected to Congress in midterms</em>. 4 nov. 2026. "
          "Disponível em: https://www.washingtonblade.com/2026/11/04/record-number-lgbtq-lawmakers-elected-congress-midterms/. "
-         "Acesso em: 5 nov. 2026. FAST COMPANY. <em>A night of historic firsts</em>. Disponível em: "
-         "https://www.fastcompany.com/91635400/midterm-elections-2026-list-of-historic-firsts-diverse-winners. Acesso em: 5 nov. 2026. "
-         "Ver também Advocate, GLAAD e ABC News.",
-         "Divergência entre fontes: a lista de hispânicos eleitos da Wikipedia não inclui Denise Powell (Nebraska), que a imprensa "
-         "cita como a primeira pessoa hispânica do estado no Congresso. Ela não entra na contagem até que a lista a inclua."]
+         "Acesso em: 5 nov. 2026. Ver também Advocate e GLAAD.",
+         "Contexto das disputas na imprensa; os vencedores e as viradas vêm dos dados. ASSOCIATED PRESS. <em>Mississippi elects "
+         "Democrat Scott Colom as state's first Black US senator since Reconstruction</em>. 11 nov. 2026. WLOX. <em>Sen.-elect Scott "
+         "Colom shares message to Mississippians after Senate victory</em>. 12 nov. 2026. Disponível em: "
+         "https://www.wlox.com/2026/11/12/sen-elect-scott-colom-celebrates-senate-race-victory-tougaloo-college/. ALASKA BEACON. "
+         "<em>Peltola elected to fill Alaska US Senate seat</em>. 17 nov. 2026. Disponível em: "
+         "https://alaskabeacon.com/2026/11/17/peltola-elected-to-fill-alaska-u-s-senate-seat-becomes-senates-56th-democrat-nationally/. "
+         "ABC NEWS. <em>Lauren Boebert will lose her seat in Congress to Democrat Laubacher, AP projects</em>. 13 nov. 2026. "
+         "Disponível em: https://www.goodmorningamerica.com/news/story/lauren-boebert-lose-seat-congress-ap-projects-138121829. "
+         f"Acesso em: {ACCESS_PT}."]
         if pt else
         [f"The source of the 2026 results is Wikipedia, which cites AP, Decision Desk HQ and state election offices; the "
-         f"Nov. 5, 2026 revision is stored in <code>Data/raw/</code>. AP blocks automated reading. For 2024 the same method "
-         f"reproduces the official result exactly ({ap}, Republicans vs Democrats). In the seats already called, the House "
-         f"numbers are slightly ahead of AP's tally of Nov. 5, 2026 at 9:10 a.m. (Brasília time): 240 D vs 147 R. "
+         f"{ACCESS_EN} revision is stored in <code>Data/raw/</code>. For 2024 the same method reproduces the official result "
+         f"exactly ({ap}, Republicans vs Democrats). For 2026 the totals match AP's tally of {ACCESS_EN} at 7:11 p.m. "
+         f"(Brasília time): House {h26['D']} D vs {h26['R']} R and Senate {s26['D']} D vs {s26['R']} R. "
          f"WIKIPEDIA. <em>2026 United States House of Representatives elections</em>. Available at: "
-         f"https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections. Accessed: Nov. 5, 2026.",
+         f"https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections. Accessed: {ACCESS_EN}.",
          "The 2026 diversity numbers are minimums, not totals: a first-time winner counts only when a source names them. The "
          f"gender of first-time winners comes from the pronouns in each one's Wikipedia article; {w['unknown']} winners with no "
          "article are left out. Nothing is inferred from first names.",
-         "Information found only in the press, still to be checked: the four first-time LGBTQ+ winners and Melat Kiros as "
-         "Colorado's first Black congresswoman. WASHINGTON BLADE. <em>Record number of LGBTQ lawmakers elected to Congress in "
-         "midterms</em>. Nov. 4, 2026. Available at: https://www.washingtonblade.com/2026/11/04/record-number-lgbtq-lawmakers-elected-congress-midterms/. "
-         "Accessed: Nov. 5, 2026. FAST COMPANY. <em>A night of historic firsts</em>. Available at: "
-         "https://www.fastcompany.com/91635400/midterm-elections-2026-list-of-historic-firsts-diverse-winners. Accessed: Nov. 5, 2026. "
-         "See also Advocate, GLAAD and ABC News.",
-         "Sources disagree: Wikipedia's list of Hispanic winners does not include Denise Powell (Nebraska), whom the press "
-         "calls the state's first Hispanic member of Congress. She is not counted until the list includes her."]), start=1))
+         "The four first-time LGBTQ+ winners come only from the press: Wikipedia's list has no section for House members-elect yet. "
+         "WASHINGTON BLADE. <em>Record number of LGBTQ lawmakers elected to Congress in midterms</em>. Nov. 4, 2026. "
+         "Available at: https://www.washingtonblade.com/2026/11/04/record-number-lgbtq-lawmakers-elected-congress-midterms/. "
+         "Accessed: Nov. 5, 2026. See also Advocate and GLAAD.",
+         "Context of the races from the press; winners and flips come from the data. ASSOCIATED PRESS. <em>Mississippi elects "
+         "Democrat Scott Colom as state's first Black US senator since Reconstruction</em>. Nov. 11, 2026. WLOX. <em>Sen.-elect Scott "
+         "Colom shares message to Mississippians after Senate victory</em>. Nov. 12, 2026. Available at: "
+         "https://www.wlox.com/2026/11/12/sen-elect-scott-colom-celebrates-senate-race-victory-tougaloo-college/. ALASKA BEACON. "
+         "<em>Peltola elected to fill Alaska US Senate seat</em>. Nov. 17, 2026. Available at: "
+         "https://alaskabeacon.com/2026/11/17/peltola-elected-to-fill-alaska-u-s-senate-seat-becomes-senates-56th-democrat-nationally/. "
+         "ABC NEWS. <em>Lauren Boebert will lose her seat in Congress to Democrat Laubacher, AP projects</em>. Nov. 13, 2026. "
+         "Available at: https://www.goodmorningamerica.com/news/story/lauren-boebert-lose-seat-congress-ap-projects-138121829. "
+         f"Accessed: {ACCESS_EN}."]), start=1))
+    L = s["late"]
+    hs, ss, gs = L["House"], L["Senate"], L["Governor"]
+    T["h_late"] = ("5. O que só se decidiu depois da semana da eleição" if pt else "5. What was decided after election week") + fn(4)
+    T["p_late"] = (
+        f"<p>Em 5 de novembro, dois dias depois da eleição, {hs['n']} cadeiras da Câmara, {ss['n']} disputas do Senado e "
+        f"{gs['n']} governos ainda não tinham vencedor. Eis como terminaram:</p><ul>"
+        f"<li><strong>Senado:</strong> os Democratas levaram as {ss['n']}, e duas viraram: {lst(ss['flips_to_D'], lang)}. "
+        f"No Mississippi, Scott Colom venceu Cindy Hyde-Smith por cerca de 4.700 votos, oito dias depois da eleição: é o primeiro "
+        f"senador negro do estado desde a Reconstrução e o primeiro democrata do Mississippi eleito senador desde 1982. "
+        f"No Alasca, Mary Peltola passou de 50% dos votos em primeira opção e dispensou a apuração por voto ranqueado; "
+        f"com Peggy Flanagan, são as primeiras mulheres indígenas eleitas para o Senado.</li>"
+        f"<li><strong>Câmara:</strong> as {hs['n']} cadeiras restantes ficaram {hs['D']} com os Democratas e {hs['R']} com os "
+        f"Republicanos. Mas {len(hs['flips_to_D'])} delas viraram para os Democratas "
+        f"({', '.join(hs['flips_to_D'])}), entre elas a de Lauren Boebert (CO-4), derrotada pela almirante da reserva Eileen Laubacher "
+        f"por cerca de 3.400 votos, e {len(hs['flips_to_R'])} para os Republicanos ({', '.join(hs['flips_to_R'])}).</li>"
+        f"<li><strong>Governadores:</strong> dos {gs['n']} em aberto, {gs['D']} ficaram com os Democratas e {gs['R']} com os "
+        f"Republicanos; o Alasca virou para os Democratas.</li></ul>"
+        if pt else
+        f"<p>On November 5, two days after the election, {hs['n']} House seats, {ss['n']} Senate races and {gs['n']} "
+        f"governorships were still uncalled. This is how they ended:</p><ul>"
+        f"<li><strong>Senate:</strong> Democrats won all {ss['n']}, and two flipped: {lst(ss['flips_to_D'], lang)}. "
+        f"In Mississippi, Scott Colom beat Cindy Hyde-Smith by about 4,700 votes, eight days after the election: he is the state's "
+        f"first Black senator since Reconstruction and the first Mississippi Democrat elected to the Senate since 1982. "
+        f"In Alaska, Mary Peltola passed 50% of first-choice votes, so no ranked-choice tabulation was needed; "
+        f"with Peggy Flanagan, they are the first Native American women elected to the Senate.</li>"
+        f"<li><strong>House:</strong> the remaining {hs['n']} seats split {hs['D']} Democratic and {hs['R']} Republican. "
+        f"But {len(hs['flips_to_D'])} flipped to Democrats ({', '.join(hs['flips_to_D'])}), "
+        f"among them Lauren Boebert's (CO-4), lost to retired rear admiral Eileen Laubacher by about 3,400 votes, and "
+        f"{len(hs['flips_to_R'])} to Republicans ({', '.join(hs['flips_to_R'])}).</li>"
+        f"<li><strong>Governors:</strong> of the {gs['n']} uncalled, {gs['D']} went to Democrats and {gs['R']} to Republicans; "
+        f"Alaska flipped to Democrats.</li></ul>")
     T["notes_title"] = "Notas" if pt else "Notes"
     T["h_method"] = "Como ler os números" if pt else "How to read the numbers"
     T["p_method"] = (
-        "<ul><li>Azul é sempre Democrata e vermelho, sempre Republicano. Outros partidos e disputas sem resultado ficam em cinza.</li>"
+        "<ul><li>Azul é sempre Democrata e vermelho, sempre Republicano. Outros partidos ficam em cinza.</li>"
         "<li>Uma disputa só conta como decidida quando a fonte marca o vencedor. Nenhum resultado é estimado.</li>"
         "<li>2024 bate com o resultado oficial da Câmara: 220 Republicanos e 215 Democratas.</li>"
         "<li>A série histórica da Câmara é a tabela oficial <em>Party Divisions</em> do Historiador da Câmara.</li>"
         "<li>Mulheres, negros e hispânicos por legislatura vêm das listas oficiais do Historiador da Câmara; indígenas e LGBTQ+, "
-        "das listas da Wikipedia. A linha conta quem passou pela Câmara em cada legislatura, inclusive substitutos; os pontos contam "
+        "das listas da Wikipedia. Os novatos de 2026 vêm das seções de eleitos das listas da Wikipedia. A linha conta quem passou pela Câmara em cada legislatura, inclusive substitutos; os pontos contam "
         "só os eleitos em novembro.</li>"
         "<li>Mulheres eleitas em 2026: para quem já está na Câmara, o tratamento oficial do Clerk (Mr./Ms.); para as novatas, os "
         "pronomes do artigo da Wikipedia de cada uma. Quem não tem fonte fica de fora; nada é deduzido pelo primeiro nome.</li>"
         "<li>Novatos dos outros grupos só entram quando uma fonte os nomeia. Por isso 2026 é um mínimo, não um total.</li>"
         "<li>Novato quer dizer quem não está na Câmara atual; alguns, como Elaine Luria, já foram deputados antes.</li></ul>"
         if pt else
-        "<ul><li>Blue is always Democratic and red always Republican. Other parties and uncalled races are grey.</li>"
+        "<ul><li>Blue is always Democratic and red always Republican. Other parties are grey.</li>"
         "<li>A race counts as called only when the source marks a winner. No result is estimated.</li>"
         "<li>2024 matches the official House result: 220 Republicans and 215 Democrats.</li>"
         "<li>The House series is the House Historian's official <em>Party Divisions</em> table.</li>"
         "<li>Women, Black and Hispanic members by Congress come from the House Historian's official lists; Native American and "
-        "LGBTQ+ members from Wikipedia's lists. The line counts everyone who served during each Congress, replacements included; "
+        "LGBTQ+ members from Wikipedia's lists. First-time 2026 winners come from the members-elect sections of Wikipedia's lists. The line counts everyone who served during each Congress, replacements included; "
         "the dots count only those elected in November.</li>"
         "<li>Women elected in 2026: the Clerk's courtesy title (Mr./Ms.) for current members; for first-time winners, the pronouns "
         "in each one's Wikipedia article. Winners with no source are left out; nothing is inferred from first names.</li>"
@@ -267,8 +318,7 @@ PAGE = """<!doctype html>
 <p class="warn">{warn}</p>
 <p class="lead">{lead}</p>
 <div class="legend"><span><span class="sw" style="background:var(--dem)"></span>{leg_d}</span>
-<span><span class="sw" style="background:var(--rep)"></span>{leg_r}</span>
-<span><span class="sw" style="background:var(--open)"></span>{js_open}</span></div>
+<span><span class="sw" style="background:var(--rep)"></span>{leg_r}</span></div>
 
 <h2 id="parte-1">{h_parties}</h2>
 {p_parties}
@@ -294,6 +344,8 @@ PAGE = """<!doctype html>
 <img src="{img}05_diversidade_serie.png" alt="{alt_05}">
 <img src="{img}06_grupos_2024_2026.png" alt="{alt_06}">
 <img src="{img}07_mulheres_partido.png" alt="{alt_07}">
+<h2 id="parte-5">{h_late}</h2>
+{p_late}
 
 <h2>{h_method}</h2>
 {p_method}

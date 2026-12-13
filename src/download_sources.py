@@ -20,6 +20,7 @@ SOURCES = {
     "w_List_of_LGBTQ_members_of_the_United_States_Congress.wiki": WIKI + "List_of_LGBTQ_members_of_the_United_States_Congress",
     "w_List_of_Native_Americans_in_the_United_States_Congress.wiki": WIKI + "List_of_Native_Americans_in_the_United_States_Congress",
     "w_List_of_Hispanic_and_Latino_Americans_in_the_United_States_Congress.wiki": WIKI + "List_of_Hispanic_and_Latino_Americans_in_the_United_States_Congress",
+    "w_List_of_African-American_United_States_representatives.wiki": WIKI + "List_of_African-American_United_States_representatives",
     "MemberData.xml": "https://clerk.house.gov/xml/lists/MemberData.xml",
     "hh_party_divisions.html": HH + "Institution/Party-Divisions/Party-Divisions/",
     "hh_WIC.html": HH + "Exhibitions-and-Publications/WIC/Historical-Data/Women-Representatives-and-Senators-by-Congress/",

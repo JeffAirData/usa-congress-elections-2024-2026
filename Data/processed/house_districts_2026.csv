@@ -1,39 +1,39 @@
 state,district,incumbents,incumbent_parties,notes,new_seat,winner,winner_party,winner_link,called,label
-AL,1,,,New member elected.,True,Jerry Carl,R,Jerry Carl,True,Republican gain
-AL,2,Shomari Figures; Barry Moore,D; R,Incumbent re-elected. | Incumbent retired to run for U.S. Senate.,False,Shomari Figures,D,Shomari Figures,True,
+AL,1,Barry Moore,R,Incumbent retired to run for U.S. Senate.,False,Jerry Carl,R,Jerry Carl,True,Republican hold
+AL,2,Shomari Figures,D,Incumbent re-elected.,False,Shomari Figures,D,Shomari Figures,True,
 AL,3,Mike Rogers,R,Incumbent re-elected.,False,Mike Rogers,R,Mike Rogers (Alabama politician),True,
 AL,4,Robert Aderholt,R,Incumbent re-elected.,False,Robert Aderholt,R,Robert Aderholt,True,
 AL,5,Dale Strong,R,Incumbent re-elected.,False,Dale Strong,R,Dale Strong,True,
 AL,6,Gary Palmer,R,Incumbent re-elected.,False,Gary Palmer,R,Gary Palmer,True,
 AL,7,Terri Sewell,D,Incumbent re-elected.,False,Terri Sewell,D,Terri Sewell,True,
-AK,AL,,R,Incumbent advanced to general,False,,,,False,
-AZ,1,David Schweikert,R,Incumbent retiring to run for governor,False,,,,False,
-AZ,2,Eli Crane,R,Incumbent renominated,False,,,,False,
+AK,AL,,R,Incumbent re-elected.,False,Nick Begich III,R,Nick Begich III,True,
+AZ,1,David Schweikert,R,Incumbent retired to run for governor.,False,Amish Shah,D,Amish Shah,True,Democratic gain
+AZ,2,Eli Crane,R,Incumbent re-elected.,False,Eli Crane,R,Eli Crane,True,
 AZ,3,Yassamin Ansari,D,Incumbent re-elected.,False,Yassamin Ansari,D,Yassamin Ansari,True,
 AZ,4,Greg Stanton,D,Incumbent re-elected.,False,Greg Stanton,D,Greg Stanton,True,
-AZ,5,Andy Biggs,R,Incumbent retiring to run for governor,False,,,,False,
+AZ,5,Andy Biggs,R,Incumbent retired to run for governor.,False,Mark Lamb,R,Mark Lamb (sheriff),True,Republican hold
 AZ,6,Juan Ciscomani,R,Incumbent lost re-election.,False,JoAnna Mendoza,D,JoAnna Mendoza,True,Democratic gain
 AZ,7,Adelita Grijalva,D,Incumbent re-elected.,False,Adelita Grijalva,D,Adelita Grijalva,True,
-AZ,8,Abraham Hamadeh,R,Incumbent renominated,False,,,,False,
+AZ,8,Abraham Hamadeh,R,Incumbent re-elected.,False,Abraham Hamadeh,R,Abraham Hamadeh,True,
 AZ,9,Paul Gosar,R,Incumbent re-elected.,False,Paul Gosar,R,Paul Gosar,True,
 AR,1,Rick Crawford,R,Incumbent re-elected.,False,Rick Crawford,R,Rick Crawford (politician),True,
-AR,2,French Hill,R,Incumbent renominated,False,,,,False,
+AR,2,French Hill,R,Incumbent re-elected.,False,French Hill,R,French Hill (politician),True,
 AR,3,Steve Womack,R,Incumbent re-elected.,False,Steve Womack,R,Steve Womack,True,
 AR,4,Bruce Westerman,R,Incumbent re-elected.,False,Bruce Westerman,R,Bruce Westerman,True,
 CA,1,James Gallagher,R,Incumbent lost re-election.,False,Mike McGuire,D,Mike McGuire (politician),True,Democratic gain
 CA,2,Jared Huffman,D,Incumbent re-elected.,False,Jared Huffman,D,Jared Huffman,True,
 CA,3,Ami Bera,D,Incumbent re-elected.,False,Ami Bera,D,Ami Bera,True,
-CA,4,Mike Thompson,D,Incumbent advanced to general.,False,,,,False,
+CA,4,Mike Thompson,D,Incumbent lost re-election.,False,Eric Jones,D,Eric Jones (American politician),True,Democratic hold
 CA,5,Tom McClintock,R,Incumbent re-elected.,False,Tom McClintock,R,Tom McClintock,True,
 CA,6,Kevin Kiley,,Incumbent lost re-election.,False,Richard Pan,D,Richard Pan,True,Democratic gain
-CA,7,Doris Matsui,D,Incumbent advanced to general.,False,,,,False,
+CA,7,Doris Matsui,D,Incumbent re-elected.,False,Doris Matsui,D,Doris Matsui,True,
 CA,8,John Garamendi,D,Incumbent re-elected.,False,John Garamendi,D,John Garamendi,True,
 CA,9,Josh Harder,D,Incumbent re-elected.,False,Josh Harder,D,Josh Harder,True,
 CA,10,Mark DeSaulnier,D,Incumbent re-elected.,False,Mark DeSaulnier,D,Mark DeSaulnier,True,
-CA,11,Nancy Pelosi,D,Incumbent retired.,False,,,,False,Democratic hold
+CA,11,Nancy Pelosi,D,Incumbent retired.,False,Scott Wiener,D,Scott Wiener,True,Democratic hold
 CA,12,Lateefah Simon,D,Incumbent re-elected.,False,Lateefah Simon,D,Lateefah Simon,True,
 CA,13,Adam Gray,D,Incumbent re-elected.,False,Adam Gray,D,Adam Gray,True,
-CA,14,Aisha Wahab,D,Incumbent advanced to general.,False,,,,False,
+CA,14,Aisha Wahab,D,Incumbent re-elected.,False,Aisha Wahab,D,Aisha Wahab,True,
 CA,15,Kevin Mullin,D,Incumbent re-elected.,False,Kevin Mullin,D,Kevin Mullin,True,
 CA,16,Sam Liccardo,D,Incumbent re-elected.,False,Sam Liccardo,D,Sam Liccardo,True,
 CA,17,Ro Khanna,D,Incumbent re-elected.,False,Ro Khanna,D,Ro Khanna,True,
@@ -42,13 +42,13 @@ CA,19,Jimmy Panetta,D,Incumbent re-elected.,False,Jimmy Panetta,D,Jimmy Panetta,
 CA,20,Vince Fong,R,Incumbent re-elected.,False,Vince Fong,R,Vince Fong,True,
 CA,21,Jim Costa,D,Incumbent re-elected.,False,Jim Costa,D,Jim Costa,True,
 CA,22,David Valadao,R,Incumbent lost re-election.,False,Randy Villegas,D,Randy Villegas,True,Democratic gain
-CA,23,Jay Obernolte,R,Incumbent advanced to general.,False,,,,False,
+CA,23,Jay Obernolte,R,Incumbent re-elected.,False,Jay Obernolte,R,Jay Obernolte,True,
 CA,24,Salud Carbajal,D,Incumbent re-elected.,False,Salud Carbajal,D,Salud Carbajal,True,
 CA,25,Raul Ruiz,D,Incumbent re-elected.,False,Raul Ruiz,D,Raul Ruiz (politician),True,
 CA,26,Julia Brownley,D,Incumbent retired.,False,Jacqui Irwin,D,Jacqui Irwin,True,Democratic hold
 CA,27,George T. Whitesides,D,Incumbent re-elected.,False,George T. Whitesides,D,George T. Whitesides,True,
 CA,28,Judy Chu,D,Incumbent re-elected.,False,Judy Chu,D,Judy Chu,True,
-CA,29,Luz Rivas,D,Incumbent advanced to general.,False,,,,False,
+CA,29,Luz Rivas,D,Incumbent re-elected.,False,Luz Rivas,D,Luz Rivas,True,
 CA,30,Laura Friedman,D,Incumbent re-elected.,False,Laura Friedman,D,Laura Friedman,True,
 CA,31,Gil Cisneros,D,Incumbent re-elected.,False,Gil Cisneros,D,Gil Cisneros,True,
 CA,32,Brad Sherman,D,Incumbent re-elected.,False,Brad Sherman,D,Brad Sherman,True,
@@ -59,7 +59,7 @@ CA,36,Ted Lieu,D,Incumbent re-elected.,False,Ted Lieu,D,Ted Lieu,True,
 CA,37,Sydney Kamlager-Dove,D,Incumbent re-elected.,False,Sydney Kamlager-Dove,D,Sydney Kamlager-Dove,True,
 CA,38,,,New member elected.,True,Hilda Solis,D,Hilda Solis,True,Democratic gain
 CA,39,Mark Takano,D,Incumbent re-elected.,False,Mark Takano,D,Mark Takano,True,
-CA,40,Young Kim; Ken Calvert,R; R,Incumbent advanced to general. | Incumbent advanced to general.,False,,,,False,
+CA,40,Young Kim; Ken Calvert,R; R,Incumbent lost re-election. | Incumbent re-elected.,False,Ken Calvert,R,Ken Calvert,True,
 CA,41,Linda Sánchez,D,Incumbent re-elected.,False,Linda Sánchez,D,Linda Sánchez,True,
 CA,42,Robert Garcia,D,Incumbent re-elected.,False,Robert Garcia,D,Robert Garcia (California congressman),True,
 CA,43,Maxine Waters,D,Incumbent re-elected.,False,Maxine Waters,D,Maxine Waters,True,
@@ -74,9 +74,9 @@ CA,51,Sara Jacobs,D,Incumbent re-elected.,False,Sara Jacobs,D,Sara Jacobs,True,
 CA,52,Juan Vargas,D,Incumbent re-elected.,False,Juan Vargas,D,Juan Vargas,True,
 CO,1,Diana DeGette,D,Incumbent lost renomination.,False,Melat Kiros,D,Melat Kiros,True,Democratic hold
 CO,2,Joe Neguse,D,Incumbent re-elected.,False,Joe Neguse,D,Joe Neguse,True,
-CO,3,Jeff Hurd,R,Incumbent renominated,False,,,,False,
-CO,4,Lauren Boebert,R,Incumbent renominated,False,,,,False,
-CO,5,Jeff Crank,R,Incumbent renominated,False,,,,False,
+CO,3,Jeff Hurd,R,Incumbent re-elected.,False,Jeff Hurd,R,Jeff Hurd,True,
+CO,4,Lauren Boebert,R,Incumbent lost re-election.,False,Eileen Laubacher,D,Eileen Laubacher,True,Democratic gain
+CO,5,Jeff Crank,R,Incumbent lost re-election.,False,Jessica Killin,D,Jessica Killin,True,Democratic gain
 CO,6,Jason Crow,D,Incumbent re-elected.,False,Jason Crow,D,Jason Crow,True,
 CO,7,Brittany Pettersen,D,Incumbent re-elected.,False,Brittany Pettersen,D,Brittany Pettersen,True,
 CO,8,Gabe Evans,R,Incumbent lost re-election.,False,Manny Rutinel,D,Manny Rutinel,True,Democratic gain
@@ -92,13 +92,13 @@ FL,3,Kat Cammack,R,Incumbent re-elected.,False,Kat Cammack,R,Kat Cammack,True,
 FL,4,Aaron Bean,R,Incumbent re-elected.,False,Aaron Bean,R,Aaron Bean,True,
 FL,5,John Rutherford,R,Incumbent re-elected.,False,John Rutherford,R,John Rutherford (Florida politician),True,
 FL,6,Randy Fine,R,Incumbent re-elected.,False,Randy Fine,R,Randy Fine,True,
-FL,7,Cory Mills,R,Incumbent lost renomination.,False,,,,False,
+FL,7,Cory Mills,R,Incumbent lost renomination.,False,Ryan Elijah,R,Ryan Elijah,True,Republican hold
 FL,8,Mike Haridopolos,R,Incumbent re-elected.,False,Mike Haridopolos,R,Mike Haridopolos,True,
-FL,9,Darren Soto,D,Incumbent renominated,False,,,,False,
+FL,9,Darren Soto,D,Incumbent re-elected.,False,Darren Soto,D,Darren Soto,True,
 FL,10,Maxwell Frost,D,Incumbent re-elected.,False,Maxwell Frost,D,Maxwell Frost,True,
 FL,11,Daniel Webster,R,Incumbent retired.,False,Joe Strada,R,Joe Strada,True,Republican hold
 FL,12,Gus Bilirakis,R,Incumbent re-elected.,False,Gus Bilirakis,R,Gus Bilirakis,True,
-FL,13,Anna Paulina Luna,R,Incumbent renominated,False,,,,False,
+FL,13,Anna Paulina Luna,R,Incumbent re-elected.,False,Anna Paulina Luna,R,Anna Paulina Luna,True,
 FL,14,Kathy Castor,D,Incumbent re-elected.,False,Kathy Castor,D,Kathy Castor,True,
 FL,15,Laurel Lee,R,Incumbent re-elected.,False,Laurel Lee,R,Laurel Lee,True,
 FL,16,Vern Buchanan,R,Incumbent retired.,False,Sydney Gruters,R,Sydney Gruters,True,Republican hold
@@ -107,13 +107,13 @@ FL,18,Scott Franklin,R,Incumbent re-elected.,False,Scott Franklin,R,Scott Frankl
 FL,19,Byron Donalds,R,Incumbent retired to run for governor.,False,Jim Schwartzel,R,Jim Schwartzel,True,Republican hold
 FL,20,Debbie Wasserman Schultz,D,Incumbent re-elected.,False,Debbie Wasserman Schultz,D,Debbie Wasserman Schultz,True,
 FL,21,Brian Mast,R,Incumbent re-elected.,False,Brian Mast,R,Brian Mast,True,
-FL,22,,,,True,Pia Dandiya,D,Pia Dandiya,True,Democratic gain
+FL,22,,,New member elected.,True,Pia Dandiya,D,Pia Dandiya,True,Democratic gain
 FL,23,Lois Frankel,D,Incumbent re-elected.,False,Lois Frankel,D,Lois Frankel,True,
 FL,24,Frederica Wilson,D,Incumbent retired.,False,Oliver Gilbert,D,Oliver Gilbert,True,Democratic hold
 FL,25,Jared Moskowitz,D,Incumbent re-elected.,False,Jared Moskowitz,D,Jared Moskowitz,True,
-FL,26,Mario Díaz-Balart,R,Incumbent renominated,False,,,,False,
-FL,27,María Elvira Salazar,R,Incumbent renominated,False,,,,False,
-FL,28,Carlos A. Giménez,R,Incumbent re-elected.,False,Carlos A. Giménez,R,Carlos A. Giménez,True,
+FL,26,Mario Díaz-Balart,R,Incumbent re-elected.,False,Mario Díaz-Balart,R,Mario Díaz-Balart,True,
+FL,27,María Elvira Salazar,R,Incumbent re-elected.,False,María Elvira Salazar,R,María Elvira Salazar,True,
+FL,28,Carlos A. Gimenez,R,Incumbent re-elected.,False,Carlos A. Gimenez,R,Carlos A. Gimenez,True,
 GA,1,Buddy Carter,R,Incumbent retired to run for U.S. Senate.,False,Jim Kingston,R,Jim Kingston (politician),True,Republican hold
 GA,2,Sanford Bishop,D,Incumbent re-elected.,False,Sanford Bishop,D,Sanford Bishop,True,
 GA,3,Brian Jack,R,Incumbent re-elected.,False,Brian Jack,R,Brian Jack,True,
@@ -126,7 +126,7 @@ GA,9,Andrew Clyde,R,Incumbent re-elected.,False,Andrew Clyde,R,Andrew Clyde,True
 GA,10,Mike Collins,R,Incumbent retired to run for U.S. Senate.,False,Houston Gaines,R,Houston Gaines,True,Republican hold
 GA,11,Barry Loudermilk,R,Incumbent retired.,False,John Cowan,R,John Cowan (Georgia politician),True,Republican hold
 GA,12,Rick Allen,R,Incumbent re-elected.,False,Rick Allen,R,Rick Allen (politician),True,
-GA,13,Everton Blair,D,Incumbent lost nomination for full term; later elected to complete unexpired term.,False,Jasmine Clark,D,Jasmine Clark,True,Democratic hold
+GA,13,Everton Blair,D,"Incumbent was elected to fill the expiring term in a special election held after the regular primary, which he already lost to Clark.",False,Jasmine Clark,D,Jasmine Clark,True,Democratic hold
 GA,14,Clay Fuller,R,Incumbent re-elected.,False,Clay Fuller,R,Clay Fuller,True,
 HI,1,Ed Case,D,Incumbent re-elected.,False,Ed Case,D,Ed Case,True,
 HI,2,Jill Tokuda,D,Incumbent re-elected.,False,Jill Tokuda,D,Jill Tokuda,True,
@@ -176,15 +176,15 @@ LA,1,Steve Scalise,R,Incumbent re-elected.,False,Steve Scalise,R,Steve Scalise,T
 LA,2,Troy Carter,D,Incumbent re-elected.,False,Troy Carter,D,Troy Carter (politician),True,
 LA,3,Clay Higgins,R,Incumbent re-elected.,False,Clay Higgins,R,Clay Higgins,True,
 LA,4,Mike Johnson,R,Incumbent re-elected.,False,Mike Johnson,R,Mike Johnson,True,
-LA,5,Julia Letlow,R,Incumbent retired to run for U.S. Senate.,False,,,,False,
-LA,6,Cleo Fields,D,Incumbent retired to run for Louisiana State Senate.,False,,,,False,
+LA,5,Julia Letlow,R,Incumbent retired to run for U.S. Senate.,False,Gabe Firment,R,Gabe Firment,True,Republican hold
+LA,6,Cleo Fields,D,Incumbent retired to run for Louisiana State Senate.,False,Blake Miguez,R,Blake Miguez,True,Republican gain
 ME,1,Chellie Pingree,D,Incumbent re-elected.,False,Chellie Pingree,D,Chellie Pingree,True,
-ME,2,Jared Golden,D,Incumbent retiring,False,,,,False,
+ME,2,Jared Golden,D,Incumbent retired.,False,Paul LePage,R,Paul LePage,True,Republican gain
 MD,1,Andy Harris,R,Incumbent re-elected.,False,Andy Harris,R,Andy Harris (politician),True,
 MD,2,Johnny Olszewski,D,Incumbent re-elected.,False,Johnny Olszewski,D,Johnny Olszewski,True,
 MD,3,Sarah Elfreth,D,Incumbent re-elected.,False,Sarah Elfreth,D,Sarah Elfreth,True,
 MD,4,Glenn Ivey,D,Incumbent re-elected.,False,Glenn Ivey,D,Glenn Ivey,True,
-MD,5,Steny Hoyer,D,Incumbent retiring,False,Adrian Boafo,D,Adrian Boafo,True,Democratic hold
+MD,5,Steny Hoyer,D,Incumbent retired.,False,Adrian Boafo,D,Adrian Boafo,True,Democratic hold
 MD,6,April McClain Delaney,D,Incumbent re-elected.,False,April McClain Delaney,D,April McClain Delaney,True,
 MD,7,Kweisi Mfume,D,Incumbent re-elected.,False,Kweisi Mfume,D,Kweisi Mfume,True,
 MD,8,Jamie Raskin,D,Incumbent re-elected.,False,Jamie Raskin,D,Jamie Raskin,True,
@@ -203,15 +203,15 @@ MI,3,Hillary Scholten,D,Incumbent re-elected.,False,Hillary Scholten,D,Hillary S
 MI,4,Bill Huizenga,R,Incumbent lost re-election.,False,Sean McCann,D,Sean McCann (politician),True,Democratic gain
 MI,5,Tim Walberg,R,Incumbent re-elected.,False,Tim Walberg,R,Tim Walberg,True,
 MI,6,Debbie Dingell,D,Incumbent re-elected.,False,Debbie Dingell,D,Debbie Dingell,True,
-MI,7,Tom Barrett,R,Incumbent lost re-election.,False,William Lawrence,D,William Lawrence (activist),True,Democratic gain
+MI,7,Tom Barrett,R,Incumbent lost re-election.,False,William Lawrence,D,William Lawrence (Michigan politician),True,Democratic gain
 MI,8,Kristen McDonald Rivet,D,Incumbent re-elected.,False,Kristen McDonald Rivet,D,Kristen McDonald Rivet,True,
 MI,9,Lisa McClain,R,Incumbent re-elected.,False,Lisa McClain,R,Lisa McClain,True,
 MI,10,John James,R,Incumbent retired to run for governor.,False,Christina Hines,D,Christina Hines,True,Democratic gain
-MI,11,Haley Stevens,D,Incumbent retiring to run for U.S. Senate.,False,Jeremy Moss,D,Jeremy Moss,True,Democratic hold
+MI,11,Haley Stevens,D,Incumbent retired to run for U.S. Senate.,False,Jeremy Moss,D,Jeremy Moss,True,Democratic hold
 MI,12,Rashida Tlaib,D,Incumbent re-elected.,False,Rashida Tlaib,D,Rashida Tlaib,True,
 MI,13,Shri Thanedar,D,Incumbent lost renomination.,False,Donavan McKinney,D,Donavan McKinney,True,Democratic hold
-MN,1,Brad Finstad,R,Incumbent renominated,False,,,,False,
-MN,2,Angie Craig,,Incumbent retiring to run for U.S. Senate.,False,Matt Little,D,Matt Little,True,
+MN,1,Brad Finstad,R,Incumbent lost re-election.,False,Jake Johnson,D,Jake Johnson (Minnesota politician),True,Democratic gain
+MN,2,Angie Craig,,Incumbent retired to run for U.S. Senate.,False,Matt Little,D,Matt Little,True,
 MN,3,Kelly Morrison,,Incumbent re-elected.,False,Kelly Morrison,D,Kelly Morrison,True,
 MN,4,Betty McCollum,,Incumbent re-elected.,False,Betty McCollum,D,Betty McCollum,True,
 MN,5,Ilhan Omar,,Incumbent re-elected.,False,Ilhan Omar,D,Ilhan Omar,True,
@@ -255,9 +255,9 @@ NJ,11,Analilia Mejia,D,Incumbent re-elected.,False,Analilia Mejia,D,Analilia Mej
 NJ,12,Bonnie Watson Coleman,D,Incumbent retired.,False,Adam Hamawy,D,Adam Hamawy,True,Democratic hold
 NM,1,Melanie Stansbury,D,Incumbent re-elected.,False,Melanie Stansbury,D,Melanie Stansbury,True,
 NM,2,Gabe Vasquez,D,Incumbent re-elected.,False,Gabe Vasquez,D,Gabe Vasquez,True,
-NM,3,Teresa Leger Fernandez,D,Incumbent re-elected.,False,Teresa Leger Fernández,D,Teresa Leger Fernández,True,
-NY,1,Nick LaLota,R,Incumbent renominated,False,,,,False,
-NY,2,Andrew Garbarino,R,Incumbent renominated,False,,,,False,
+NM,3,Teresa Leger Fernández,D,Incumbent re-elected.,False,Teresa Leger Fernández,D,Teresa Leger Fernández,True,
+NY,1,Nick LaLota,R,Incumbent re-elected.,False,Nick LaLota,R,Nick LaLota,True,
+NY,2,Andrew Garbarino,R,Incumbent re-elected.,False,Andrew Garbarino,R,Andrew Garbarino,True,
 NY,3,Tom Suozzi,D,Incumbent re-elected.,False,Tom Suozzi,D,Tom Suozzi,True,
 NY,4,Laura Gillen,D,Incumbent re-elected.,False,Laura Gillen,D,Laura Gillen,True,
 NY,5,Gregory Meeks,D,Incumbent re-elected.,False,Gregory Meeks,D,Gregory Meeks,True,
@@ -276,41 +276,41 @@ NY,17,Mike Lawler,R,Incumbent lost re-election.,False,Cait Conley,D,Cait Conley,
 NY,18,Pat Ryan,D,Incumbent re-elected.,False,Pat Ryan,D,Pat Ryan (politician),True,
 NY,19,Josh Riley,D,Incumbent re-elected.,False,Josh Riley,D,Josh Riley,True,
 NY,20,Paul Tonko,D,Incumbent re-elected.,False,Paul Tonko,D,Paul Tonko,True,
-NY,21,Elise Stefanik,R,Incumbent retiring.,False,,,,False,
+NY,21,Elise Stefanik,R,Incumbent retired.,False,Anthony Constantino,R,Anthony Constantino (politician),True,Republican hold
 NY,22,John Mannion,D,Incumbent re-elected.,False,John Mannion,D,John Mannion (American politician),True,
 NY,23,Nick Langworthy,R,Incumbent re-elected.,False,Nick Langworthy,R,Nick Langworthy,True,
 NY,24,Claudia Tenney,R,Incumbent re-elected.,False,Claudia Tenney,R,Claudia Tenney,True,
 NY,25,Joseph Morelle,D,Incumbent re-elected.,False,Joseph Morelle,D,Joseph Morelle,True,
 NY,26,Tim Kennedy,D,Incumbent re-elected.,False,Tim Kennedy,D,Tim Kennedy (politician),True,
-NC,1,Don Davis,D,Incumbent re-elected,False,Don Davis,D,Don Davis (North Carolina politician),True,
+NC,1,Don Davis,D,Incumbent re-elected.,False,Don Davis,D,Don Davis (North Carolina politician),True,
 NC,2,Deborah Ross,D,Incumbent re-elected.,False,Deborah Ross,D,Deborah Ross (politician),True,
-NC,3,Greg Murphy,R,Incumbent renominated,False,,,,False,
+NC,3,Greg Murphy,R,Incumbent lost re-election.,False,Raymond Smith Jr.,D,Raymond Smith Jr.,True,Democratic gain
 NC,4,Valerie Foushee,D,Incumbent re-elected.,False,Valerie Foushee,D,Valerie Foushee,True,
-NC,5,Virginia Foxx,R,Incumbent renominated,False,,,,False,
+NC,5,Virginia Foxx,R,Incumbent lost re-election.,False,Chuck Hubbard,D,Chuck Hubbard,True,Democratic gain
 NC,6,Addison McDowell,R,Incumbent lost re-election.,False,Cyril Jefferson,D,Cyril Jefferson,True,Democratic gain
-NC,7,David Rouzer,R,Incumbent renominated,False,,,,False,
-NC,8,Mark Harris,R,Incumbent renominated,False,,,,False,
+NC,7,David Rouzer,R,Incumbent re-elected.,False,David Rouzer,R,David Rouzer,True,
+NC,8,Mark Harris,R,Incumbent re-elected.,False,Mark Harris,R,Mark Harris (North Carolina politician),True,
 NC,9,Richard Hudson,R,Incumbent lost re-election.,False,Richard Ojeda,D,Richard Ojeda,True,Democratic gain
-NC,10,Pat Harrigan,R,Incumbent renominated,False,,,,False,
+NC,10,Pat Harrigan,R,Incumbent re-elected.,False,Pat Harrigan,R,Pat Harrigan,True,
 NC,11,Chuck Edwards,R,Incumbent renominated but withdrew.,False,Jamie Ager,D,Jamie Ager,True,Democratic gain
 NC,12,Alma Adams,D,Incumbent re-elected.,False,Alma Adams,D,Alma Adams,True,
-NC,13,Brad Knott,R,Incumbent lost re-election.,False,Paul Barringer,D,Paul Barringer (attorney),True,Democratic gain
-NC,14,Tim Moore,R,Incumbent lost re-election.,False,Lakesha Womack,D,Lakesha Womack,True,Democratic gain
+NC,13,Brad Knott,R,Incumbent lost re-election.,False,Paul Barringer,D,"Paul Barringer (politician, born 1967)",True,Democratic gain
+NC,14,Tim Moore,R,Incumbent lost re-election.,False,LaKesha Womack,D,LaKesha Womack,True,Democratic gain
 ND,AL,Julie Fedorchak,R,Incumbent re-elected.,False,Julie Fedorchak,R,Julie Fedorchak,True,
-OH,1,Greg Landsman,D,Incumbent re-elected,False,Greg Landsman,D,Greg Landsman,True,
-OH,2,David Taylor,R,Incumbent re-elected,False,David Taylor,R,David Taylor (Ohio politician),True,
+OH,1,Greg Landsman,D,Incumbent re-elected.,False,Greg Landsman,D,Greg Landsman,True,
+OH,2,David Taylor,R,Incumbent re-elected.,False,David Taylor,R,David Taylor (Ohio politician),True,
 OH,3,Joyce Beatty,D,Incumbent re-elected.,False,Joyce Beatty,D,Joyce Beatty,True,
-OH,4,Jim Jordan,R,Incumbent re-elected,False,Jim Jordan,R,Jim Jordan,True,
-OH,5,Bob Latta,R,Incumbent re-elected,False,Bob Latta,R,Bob Latta,True,
-OH,6,Michael Rulli,R,Incumbent re-elected,False,Michael Rulli,R,Michael Rulli,True,
+OH,4,Jim Jordan,R,Incumbent re-elected.,False,Jim Jordan,R,Jim Jordan,True,
+OH,5,Bob Latta,R,Incumbent re-elected.,False,Bob Latta,R,Bob Latta,True,
+OH,6,Michael Rulli,R,Incumbent re-elected.,False,Michael Rulli,R,Michael Rulli,True,
 OH,7,Max Miller,R,Incumbent lost re-election.,False,Brian Poindexter,D,Brian Poindexter,True,Democratic gain
-OH,8,Warren Davidson,R,Incumbent re-elected,False,Warren Davidson,R,Warren Davidson,True,
-OH,9,Marcy Kaptur,D,Incumbent re-elected,False,Marcy Kaptur,D,Marcy Kaptur,True,
-OH,10,Mike Turner,R,Incumbent renominated,False,,,,False,
-OH,11,Shontel Brown,D,Incumbent re-elected,False,Shontel Brown,D,Shontel Brown,True,
-OH,12,Troy Balderson,R,Incumbent re-elected,False,Troy Balderson,R,Troy Balderson,True,
-OH,13,Emilia Sykes,D,Incumbent re-elected,False,Emilia Sykes,D,Emilia Sykes,True,
-OH,14,David Joyce,R,Incumbent re-elected,False,David Joyce,R,David Joyce (politician),True,
+OH,8,Warren Davidson,R,Incumbent re-elected.,False,Warren Davidson,R,Warren Davidson,True,
+OH,9,Marcy Kaptur,D,Incumbent re-elected.,False,Marcy Kaptur,D,Marcy Kaptur,True,
+OH,10,Mike Turner,R,Incumbent lost re-election.,False,Kristina Knickerbocker,D,Kristina Knickerbocker,True,Democratic gain
+OH,11,Shontel Brown,D,Incumbent re-elected.,False,Shontel Brown,D,Shontel Brown,True,
+OH,12,Troy Balderson,R,Incumbent re-elected.,False,Troy Balderson,R,Troy Balderson,True,
+OH,13,Emilia Sykes,D,Incumbent re-elected.,False,Emilia Sykes,D,Emilia Sykes,True,
+OH,14,David Joyce,R,Incumbent re-elected.,False,David Joyce,R,David Joyce (politician),True,
 OH,15,Mike Carey,R,Incumbent lost re-election.,False,Don Leonard,D,Don Leonard (politician),True,Democratic gain
 OK,1,Kevin Hern,R,Incumbent retired to run for U.S. Senate.,False,Mark Tedford,R,Mark Tedford,True,Republican hold
 OK,2,Josh Brecheen,R,Incumbent re-elected.,False,Josh Brecheen,R,Josh Brecheen,True,
@@ -342,8 +342,8 @@ PA,16,Mike Kelly,R,Incumbent re-elected.,False,Mike Kelly,R,Mike Kelly (Pennsylv
 PA,17,Chris Deluzio,D,Incumbent re-elected.,False,Chris Deluzio,D,Chris Deluzio,True,
 RI,1,Gabe Amo,D,Incumbent re-elected.,False,Gabe Amo,D,Gabe Amo,True,
 RI,2,Seth Magaziner,D,Incumbent re-elected.,False,Seth Magaziner,D,Seth Magaziner,True,
-SC,1,Nancy Mace,R,Incumbent retired to run for governor. Democratic gain.,False,Nancy Lacore,D,Nancy Lacore,True,Democratic gain
-SC,2,Joe Wilson,R,Incumbent renominated.,False,,,,False,
+SC,1,Nancy Mace,R,Incumbent retired to run for governor.,False,Nancy Lacore,D,Nancy Lacore,True,Democratic gain
+SC,2,Joe Wilson,R,Incumbent re-elected.,False,Joe Wilson,R,Joe Wilson,True,
 SC,3,Sheri Biggs,R,Incumbent re-elected.,False,Sheri Biggs,R,Sheri Biggs,True,
 SC,4,William Timmons,R,Incumbent re-elected.,False,William Timmons,R,William Timmons,True,
 SC,5,Ralph Norman,R,Incumbent retired to run for governor.,False,Wes Climer,R,Wes Climer,True,Republican hold
@@ -353,12 +353,12 @@ SD,AL,Dusty Johnson,R,Incumbent retired to run for governor.,False,Marty Jackley
 TN,1,Diana Harshbarger,R,Incumbent re-elected.,False,Diana Harshbarger,R,Diana Harshbarger,True,
 TN,2,Tim Burchett,R,Incumbent re-elected.,False,Tim Burchett,R,Tim Burchett,True,
 TN,3,Chuck Fleischmann,R,Incumbent re-elected.,False,Chuck Fleischmann,R,Chuck Fleischmann,True,
-TN,4,Scott DesJarlais,R,Incumbent renominated.,False,,,,False,
+TN,4,Scott DesJarlais,R,Incumbent lost re-election.,False,Victoria Broderick,D,Victoria Broderick,True,Democratic gain
 TN,5,Andy Ogles,R,Incumbent lost renomination.,False,Charlie Hatcher,R,Charlie Hatcher,True,Republican hold
 TN,6,John Rose,R,Incumbent retired to run for governor.,False,Johnny Garrett,R,Johnny Garrett (politician),True,Republican hold
-TN,7,Matt Van Epps,R,Incumbent renominated.,False,,,,False,
+TN,7,Matt Van Epps,R,Incumbent re-elected.,False,Matt Van Epps,R,Matt Van Epps,True,
 TN,8,David Kustoff,R,Incumbent re-elected.,False,David Kustoff,R,David Kustoff,True,
-TN,9,Steve Cohen,D,Incumbent retired.,False,,,,False,
+TN,9,Steve Cohen,D,Incumbent retired.,False,Brent Taylor,R,Brent Taylor (Tennessee politician),True,Republican gain
 TX,1,Nathaniel Moran,R,Incumbent re-elected.,False,Nathaniel Moran,R,Nathaniel Moran,True,
 TX,2,Dan Crenshaw,R,Incumbent lost renomination.,False,Steve Toth,R,Steve Toth,True,Republican hold
 TX,3,Keith Self,R,Incumbent re-elected.,False,Keith Self,R,Keith Self,True,
@@ -367,7 +367,7 @@ TX,5,Lance Gooden,R,Incumbent re-elected.,False,Lance Gooden,R,Lance Gooden,True
 TX,6,Jake Ellzey,R,Incumbent re-elected.,False,Jake Ellzey,R,Jake Ellzey,True,
 TX,7,Lizzie Fletcher,D,Incumbent re-elected.,False,Lizzie Fletcher,D,Lizzie Fletcher,True,
 TX,8,Morgan Luttrell,R,Incumbent retired.,False,Jessica Steinmann,R,Jessica Steinmann,True,Republican hold
-TX,9,,,Incumbent redistricted. New member elected.,True,Leticia Gutierrez,D,Leticia Gutierrez,True,
+TX,9,,,New member elected.,True,Leticia Gutierrez,D,Leticia Gutierrez,True,Democratic gain
 TX,10,Michael McCaul,R,Incumbent retired.,False,Chris Gober,R,Chris Gober,True,Republican hold
 TX,11,August Pfluger,R,Incumbent re-elected.,False,August Pfluger,R,August Pfluger,True,
 TX,12,Craig Goldman,R,Incumbent re-elected.,False,Craig Goldman,R,Craig Goldman,True,
@@ -380,7 +380,7 @@ TX,18,Christian Menefee; Al Green,D; D,Incumbent re-elected. | Incumbent lost re
 TX,19,Jodey Arrington,R,Incumbent retired.,False,Tom Sell,R,Tom Sell,True,Republican hold
 TX,20,Joaquin Castro,D,Incumbent re-elected.,False,Joaquin Castro,D,Joaquin Castro,True,
 TX,21,Chip Roy,R,Incumbent retired to run for Texas attorney general.,False,Mark Teixeira,R,Mark Teixeira,True,Republican hold
-TX,22,Troy Nehls,R,Incumbent retired.,False,Trever Nehls,R,,True,Republican hold
+TX,22,Troy Nehls,R,Incumbent retired.,False,Trever Nehls,R,Trever Nehls,True,Republican hold
 TX,23,,,,False,Katy Padilla Stout,D,Katy Padilla Stout,True,Democratic gain
 TX,24,Beth Van Duyne,R,Incumbent re-elected.,False,Beth Van Duyne,R,Beth Van Duyne,True,
 TX,25,Roger Williams; Marc Veasey,R; D,Incumbent re-elected. | Incumbent retired.,False,Roger Williams,R,Roger Williams (Texas politician),True,
@@ -390,23 +390,23 @@ TX,28,Henry Cuellar,D,Incumbent re-elected.,False,Henry Cuellar,D,Henry Cuellar,
 TX,29,Sylvia Garcia,D,Incumbent re-elected.,False,Sylvia Garcia,D,Sylvia Garcia,True,
 TX,30,,,New member elected.,True,Frederick Haynes III,D,Frederick Haynes III,True,Democratic gain
 TX,31,John Carter,R,Incumbent re-elected.,False,John Carter,R,John Carter (Texas politician),True,
-TX,32,,,New member elected.,True,Jace Yarbrough,R,,True,Republican gain
+TX,32,,,New member elected.,True,Jace Yarbrough,R,Jace Yarbrough,True,Republican gain
 TX,33,Jasmine Crockett; Julie Johnson,D; D,Incumbent retired to run for U.S. Senate. | Incumbent lost renomination.,False,Colin Allred,D,Colin Allred,True,Democratic hold
 TX,34,Vicente Gonzalez,D,Incumbent re-elected.,False,Vicente Gonzalez,D,Vicente Gonzalez (American politician),True,
 TX,35,,,New member elected.,True,Johnny Garcia,D,Johnny Garcia (politician),True,Democratic gain
 TX,36,Brian Babin,R,Incumbent re-elected.,False,Brian Babin,R,Brian Babin,True,
 TX,37,Lloyd Doggett; Greg Casar,D; D,Incumbent retired. | Incumbent re-elected.,False,Greg Casar,D,Greg Casar,True,
-TX,38,Wesley Hunt,R,Incumbent retired to run for U.S. Senate,False,Jon Bonck,R,Jon Bonck,True,Republican hold
-UT,1,,,New member elected. Democratic gain.,True,Ben McAdams,D,Ben McAdams,True,Democratic gain
-UT,2,Blake Moore,R,Incumbent renominated.,False,,,,False,
+TX,38,Wesley Hunt,R,Incumbent retired to run for U.S. Senate.,False,Jon Bonck,R,Jon Bonck,True,Republican hold
+UT,1,,,New member elected.,True,Ben McAdams,D,Ben McAdams,True,Democratic gain
+UT,2,Blake Moore,R,Incumbent re-elected.,False,Blake Moore,R,Blake Moore,True,
 UT,3,Celeste Maloy,R,Incumbent re-elected.,False,Celeste Maloy,R,Celeste Maloy,True,
-UT,4,Burgess Owens; Mike Kennedy,R; R,Incumbent retired. | Incumbent re-elected.,False,,,,False,
+UT,4,Burgess Owens; Mike Kennedy,R; R,Incumbent retired. | Incumbent re-elected.,False,Mike Kennedy,R,Mike Kennedy,True,
 VT,AL,Becca Balint,D,Incumbent re-elected.,False,Becca Balint,D,Becca Balint,True,
-VA,1,Rob Wittman,R,Incumbent lost re-election.,False,Shannon Taylor,D,Shannon Taylor (attorney),True,Democratic gain
+VA,1,Rob Wittman,R,Incumbent lost re-election.,False,Shannon Taylor,D,Shannon Taylor (politician),True,Democratic gain
 VA,2,Jen Kiggans,R,Incumbent lost re-election.,False,Elaine Luria,D,Elaine Luria,True,Democratic gain
 VA,3,Bobby Scott,D,Incumbent re-elected.,False,Bobby Scott,D,Bobby Scott (politician),True,
 VA,4,Jennifer McClellan,D,Incumbent re-elected.,False,Jennifer McClellan,D,Jennifer McClellan,True,
-VA,5,John McGuire,R,Incumbent renominated.,False,,,,False,
+VA,5,John McGuire,R,Incumbent re-elected.,False,John McGuire,R,John McGuire (Virginia politician),True,
 VA,6,Ben Cline,R,Incumbent re-elected.,False,Ben Cline,R,Ben Cline,True,
 VA,7,Eugene Vindman,D,Incumbent re-elected.,False,Eugene Vindman,D,Eugene Vindman,True,
 VA,8,Don Beyer,D,Incumbent re-elected.,False,Don Beyer,D,Don Beyer,True,
@@ -416,8 +416,8 @@ VA,11,James Walkinshaw,D,Incumbent re-elected.,False,James Walkinshaw,D,James Wa
 WA,1,Suzan DelBene,D,Incumbent re-elected.,False,Suzan DelBene,D,Suzan DelBene,True,
 WA,2,Rick Larsen,D,Incumbent re-elected.,False,Rick Larsen,D,Rick Larsen,True,
 WA,3,Marie Gluesenkamp Perez,D,Incumbent re-elected.,False,Marie Gluesenkamp Perez,D,Marie Gluesenkamp Perez,True,
-WA,4,Dan Newhouse,R,Incumbent retired.,False,,,,False,
-WA,5,Michael Baumgartner,R,Incumbent advanced to general.,False,,,,False,
+WA,4,Dan Newhouse,R,Incumbent retired.,False,Amanda McKinney,R,Amanda McKinney,True,Republican hold
+WA,5,Michael Baumgartner,R,Incumbent re-elected.,False,Michael Baumgartner,R,Michael Baumgartner,True,
 WA,6,Emily Randall,D,Incumbent re-elected.,False,Emily Randall,D,Emily Randall,True,
 WA,7,Pramila Jayapal,D,Incumbent re-elected.,False,Pramila Jayapal,D,Pramila Jayapal,True,
 WA,8,Kim Schrier,D,Incumbent re-elected.,False,Kim Schrier,D,Kim Schrier,True,
@@ -427,10 +427,10 @@ WV,1,Carol Miller,R,Incumbent re-elected.,False,Carol Miller,R,Carol Miller (pol
 WV,2,Riley Moore,R,Incumbent re-elected.,False,Riley Moore,R,Riley Moore,True,
 WI,1,Bryan Steil,R,Incumbent lost re-election.,False,Mitchell Berman,D,Mitchell Berman (politician),True,Democratic gain
 WI,2,Mark Pocan,D,Incumbent re-elected.,False,Mark Pocan,D,Mark Pocan,True,
-WI,3,Derrick Van&nbsp;Orden,R,Incumbent lost re-election.,False,Rebecca Cooke,D,Rebecca Cooke (politician),True,Democratic gain
+WI,3,Derrick Van&nbsp;Orden,R,Incumbent lost re-election.,False,Rebecca Cooke,D,Rebecca Cooke,True,Democratic gain
 WI,4,Gwen Moore,D,Incumbent re-elected.,False,Gwen Moore,D,Gwen Moore,True,
 WI,5,Scott Fitzgerald,R,Incumbent re-elected.,False,Scott Fitzgerald,R,Scott Fitzgerald (politician),True,
 WI,6,Glenn Grothman,R,Incumbent re-elected.,False,Glenn Grothman,R,Glenn Grothman,True,
-WI,7,Tom Tiffany,R,Incumbent retired to run for governor.,False,Michael Alfonso,R,,True,Republican hold
+WI,7,Tom Tiffany,R,Incumbent retired to run for governor.,False,Michael Alfonso,R,Michael Alfonso (politician),True,Republican hold
 WI,8,Tony Wied,R,Incumbent re-elected.,False,Tony Wied,R,Tony Wied,True,
 WY,AL,Harriet Hageman,R,Incumbent retired to run for U.S. Senate.,False,Chuck Gray,R,Chuck Gray (Wyoming politician),True,Republican hold

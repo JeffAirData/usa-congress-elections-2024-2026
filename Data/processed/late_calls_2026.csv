@@ -1,0 +1,51 @@
+office,race,incumbent,incumbent_party,winner,winner_party,flip
+House,AK-AL,,R,Nick Begich III,R,False
+House,AZ-1,David Schweikert,R,Amish Shah,D,True
+House,AZ-2,Eli Crane,R,Eli Crane,R,False
+House,AZ-5,Andy Biggs,R,Mark Lamb,R,False
+House,AZ-8,Abraham Hamadeh,R,Abraham Hamadeh,R,False
+House,AR-2,French Hill,R,French Hill,R,False
+House,CA-4,Mike Thompson,D,Eric Jones,D,False
+House,CA-7,Doris Matsui,D,Doris Matsui,D,False
+House,CA-11,Nancy Pelosi,D,Scott Wiener,D,False
+House,CA-14,Aisha Wahab,D,Aisha Wahab,D,False
+House,CA-23,Jay Obernolte,R,Jay Obernolte,R,False
+House,CA-29,Luz Rivas,D,Luz Rivas,D,False
+House,CA-40,Young Kim; Ken Calvert,R; R,Ken Calvert,R,False
+House,CO-3,Jeff Hurd,R,Jeff Hurd,R,False
+House,CO-4,Lauren Boebert,R,Eileen Laubacher,D,True
+House,CO-5,Jeff Crank,R,Jessica Killin,D,True
+House,FL-7,Cory Mills,R,Ryan Elijah,R,False
+House,FL-9,Darren Soto,D,Darren Soto,D,False
+House,FL-13,Anna Paulina Luna,R,Anna Paulina Luna,R,False
+House,FL-26,Mario Díaz-Balart,R,Mario Díaz-Balart,R,False
+House,FL-27,María Elvira Salazar,R,María Elvira Salazar,R,False
+House,LA-5,Julia Letlow,R,Gabe Firment,R,False
+House,LA-6,Cleo Fields,D,Blake Miguez,R,True
+House,ME-2,Jared Golden,D,Paul LePage,R,True
+House,MN-1,Brad Finstad,R,Jake Johnson,D,True
+House,NY-1,Nick LaLota,R,Nick LaLota,R,False
+House,NY-2,Andrew Garbarino,R,Andrew Garbarino,R,False
+House,NY-21,Elise Stefanik,R,Anthony Constantino,R,False
+House,NC-3,Greg Murphy,R,Raymond Smith Jr.,D,True
+House,NC-5,Virginia Foxx,R,Chuck Hubbard,D,True
+House,NC-7,David Rouzer,R,David Rouzer,R,False
+House,NC-8,Mark Harris,R,Mark Harris,R,False
+House,NC-10,Pat Harrigan,R,Pat Harrigan,R,False
+House,OH-10,Mike Turner,R,Kristina Knickerbocker,D,True
+House,SC-2,Joe Wilson,R,Joe Wilson,R,False
+House,TN-4,Scott DesJarlais,R,Victoria Broderick,D,True
+House,TN-7,Matt Van Epps,R,Matt Van Epps,R,False
+House,TN-9,Steve Cohen,D,Brent Taylor,R,True
+House,UT-2,Blake Moore,R,Blake Moore,R,False
+House,UT-4,Burgess Owens; Mike Kennedy,R; R,Mike Kennedy,R,False
+House,VA-5,John McGuire,R,John McGuire,R,False
+House,WA-4,Dan Newhouse,R,Amanda McKinney,R,False
+House,WA-5,Michael Baumgartner,R,Michael Baumgartner,R,False
+Senate,Alaska,Dan Sullivan,R,Mary Peltola,D,True
+Senate,Michigan,Gary Peters,D,Abdul El-Sayed,D,False
+Senate,Mississippi,Cindy Hyde-Smith,R,Scott Colom,D,True
+Governor,Alaska,Mike Dunleavy,R,Jonathan Kreiss-Tomkins,D,True
+Governor,California,Gavin Newsom,D,Xavier Becerra,D,False
+Governor,Kansas,Laura Kelly,D,Cindy Holscher,D,False
+Governor,Oklahoma,Kevin Stitt,R,Mike Mazzei,R,False

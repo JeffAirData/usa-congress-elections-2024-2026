@@ -1,7 +1,7 @@
 """Instagram carousel: 1080x1350 cards (4:5), one big number per card, Portuguese.
 
 Every number comes from Data/processed, the same as the page and the LinkedIn post.
-Output: publication/instagram/card_01.png ... and legenda.md (the caption).
+Output: publication/instagram/card_01.png ..., the square copies in quadrado/, and legenda.md (the caption).
 """
 from __future__ import annotations
 
@@ -32,15 +32,22 @@ def card(n: int, total: int):
     ax.axis("off")
     ax.add_patch(FancyBboxPatch((0, 1338), 540, 12, boxstyle="square,pad=0", color=DEM))
     ax.add_patch(FancyBboxPatch((540, 1338), 540, 12, boxstyle="square,pad=0", color=REP))
-    ax.text(80, 70, "Dados parciais de 5/11/2026 · Wikipedia (AP, DDHQ), House Historian, House Clerk",
+    ax.text(80, 70, "Resultado final (13/12/2026) · Wikipedia (AP, DDHQ), House Historian, House Clerk",
             fontsize=15, color=MUTED, va="center")
     ax.text(1000, 70, f"{n}/{total}", fontsize=17, color=MUTED, va="center", ha="right", fontweight="bold")
     return fig, ax
 
 
 def save(fig, n: int) -> None:
-    fig.savefig(OUT / f"card_{n:02d}.png", dpi=100, facecolor=SURFACE)
+    """Write the 1080x1350 card and a square 1080x1080 copy (the same card scaled down and centred)."""
+    from PIL import Image
+    path = OUT / f"card_{n:02d}.png"
+    fig.savefig(path, dpi=100, facecolor=SURFACE)
     plt.close(fig)
+    (OUT / "quadrado").mkdir(exist_ok=True)
+    sq = Image.new("RGB", (1080, 1080), SURFACE)
+    sq.paste(Image.open(path).convert("RGB").resize((864, 1080), Image.LANCZOS), (108, 0))
+    sq.save(OUT / "quadrado" / f"card_{n:02d}.png")
 
 
 def kicker(ax, txt: str, y: float = 1210) -> None:
@@ -78,8 +85,12 @@ def main() -> None:
     worst = mid.loc[mid.change.idxmin()]
     h24, h26, sb, s26, gb, g26, w = (s["house_2024"], s["house_2026"], s["senate_before"], s["senate_2026"],
                                     s["gov_before"], s["gov_2026"], s["women"])
-    lo, hi = h24["R"] - h26["R"] - h26["open"], h24["R"] - h26["R"]
-    N = 8
+    loss = h24["R"] - h26["R"]
+    rank = int((-mid.change > loss).sum()) + 1
+    hs, ss = s["late"]["House"], s["late"]["Senate"]
+    gw = pd.read_csv(DATA / "house_winners_2026_gender.csv")
+    new_w = gw[(gw.gender == "F") & gw.new_member].winner_party.value_counts()
+    N = 9
 
     # 1 cover
     fig, ax = card(1, N)
@@ -91,18 +102,18 @@ def main() -> None:
     ax.add_patch(FancyBboxPatch((560, 430), 440, 110, boxstyle="round,pad=0,rounding_size=18", color=REP))
     ax.text(300, 485, "Democratas", fontsize=36, color="white", fontweight="bold", ha="center", va="center")
     ax.text(780, 485, "Republicanos", fontsize=36, color="white", fontweight="bold", ha="center", va="center")
-    ax.text(80, 300, "Resultados parciais, dois dias depois\nda eleição. Arraste para o lado →", fontsize=30,
+    ax.text(80, 300, "Resultado final, com as disputas\nque só terminaram em novembro. Arraste →", fontsize=30,
             color=INK, va="center", linespacing=1.3)
     save(fig, 1)
 
     # 2-4 chambers
     blocks = [
         (2, "Câmara dos Deputados · 435 cadeiras", h24, h26, 435, "eleição de 2024", 218,
-         f"Os Democratas já passaram\ndos 218 da maioria.\n{h26['open']} cadeiras ainda em aberto."),
+         f"Os Democratas passaram\ndos 218 da maioria.\n{s['house_flips_to_D']} cadeiras viraram para eles."),
         (3, "Senado · 100 cadeiras", sb, s26, 100, "antes da eleição", 51,
-         f"{len(s['senate_flips_to_D'])} cadeiras viraram para os\nDemocratas, entre elas Texas,\nOhio e Carolina do Norte."),
+         f"{len(s['senate_flips_to_D'])} cadeiras viraram para os\nDemocratas, entre elas Texas,\nMississippi e Alasca."),
         (4, "Governadores · 50 estados", gb, g26, 50, "antes da eleição", None,
-         f"Viraram para os Democratas:\nGeórgia, Iowa, Nevada,\nOhio e Texas."),
+         f"Viraram para os Democratas:\nAlasca, Geórgia, Iowa,\nNevada, Ohio e Texas."),
     ]
     for n, title, before, after, total, blabel, maj, note in blocks:
         fig, ax = card(n, N)
@@ -116,7 +127,7 @@ def main() -> None:
         ax.text(330, 780, "→", fontsize=64, color=INK_2, va="center")
         ax.text(440, 780, f"{after['R']}", fontsize=104, color=REP, fontweight="bold", va="center")
         bar(ax, 560, before["D"], before["R"], 0, total, blabel, faded=True)
-        bar(ax, 420, after["D"], after["R"], after["open"], total, f"2026, parcial · cinza = {after['open']} em aberto")
+        bar(ax, 420, after["D"], after["R"], after["open"], total, "eleição de 2026")
         if maj:
             x = 80 + 920 * maj / total
             ax.plot([x, x], [400, 650], color=INK, lw=2, ls=(0, (3, 3)))
@@ -130,11 +141,11 @@ def main() -> None:
     ax.text(80, 1030, "O partido do presidente\nquase sempre perde\nno meio do mandato", fontsize=50, fontweight="bold",
             va="center", linespacing=1.1)
     ax.text(80, 820, f"Republicanos em 2026: perda de", fontsize=32, color=INK_2, va="center")
-    ax.text(80, 700, f"{lo} a até {hi}", fontsize=120, color=REP, fontweight="bold", va="center")
+    ax.text(80, 700, f"{loss}", fontsize=140, color=REP, fontweight="bold", va="center")
     ax.text(80, 590, "cadeiras na Câmara.", fontsize=32, color=INK_2, va="center")
     ax.add_patch(FancyBboxPatch((80, 330), 920, 180, boxstyle="round,pad=0,rounding_size=18", color=LINE))
-    ax.text(120, 420, f"Dependendo das {h26['open']} cadeiras ainda em jogo.\n"
-                      f"Se passar de {-int(worst.change)} cadeiras, é recorde!", fontsize=28, va="center", linespacing=1.4)
+    ax.text(120, 420, f"A {rank}ª maior perda desde 1946.\n"
+                      f"O recorde segue sendo {-int(worst.change)}, em {int(worst.year)}.", fontsize=28, va="center", linespacing=1.4)
     save(fig, 5)
 
     # 6 women
@@ -145,7 +156,7 @@ def main() -> None:
             fontsize=28, color=INK_2, va="center")
     big_pair(ax, 740, w["D_2024"], w["D_2026"], DEM, "Democratas")
     big_pair(ax, 460, w["R_2024"], w["R_2026"], REP, "Republicanas")
-    ax.text(80, 210, f"As {g.loc['women','new_identified']} novatas já confirmadas\nsão todas democratas.", fontsize=32,
+    ax.text(80, 210, f"Das {g.loc['women','new_identified']} novatas, {new_w.get('D', 0)} são democratas\ne {new_w.get('R', 0)} republicana{'s' if new_w.get('R', 0) != 1 else ''}.", fontsize=32,
             va="center", linespacing=1.3)
     save(fig, 6)
 
@@ -162,49 +173,68 @@ def main() -> None:
         ax.text(260, y - 30, "→", fontsize=60, color=INK_2, va="center")
         ax.text(370, y - 30, b, fontsize=96, color=INK, fontweight="bold", va="center")
     ax.add_patch(FancyBboxPatch((80, 170), 920, 250, boxstyle="round,pad=0,rounding_size=18", color=LINE))
-    ax.text(120, 295, "No Senado, duas estreias:\nPeggy Flanagan, 1ª mulher indígena eleita\nChris Pappas, 1º homem abertamente gay eleito",
+    ax.text(120, 295, "No Senado: Peggy Flanagan e Mary Peltola,\nprimeiras mulheres indígenas eleitas;\nChris Pappas, 1º homem abertamente gay eleito",
             fontsize=25, va="center", linespacing=1.35)
     save(fig, 7)
 
-    # 8 call to action
+    # 8 the last stretch
     fig, ax = card(8, N)
+    kicker(ax, "A reta final")
+    ax.text(80, 1035, f"Em 5/11, ainda estavam\nem aberto {hs['n']} cadeiras da\nCâmara e {ss['n']} do Senado", fontsize=44,
+            fontweight="bold", va="center", linespacing=1.15)
+    items = [("Mississippi", DEM, "Scott Colom vence por ~4.700 votos: 1º senador\nnegro do estado desde a Reconstrução"),
+             ("Alasca", DEM, "Mary Peltola passa de 50% e vira a cadeira\nsem precisar do voto ranqueado"),
+             ("Colorado", DEM, "Lauren Boebert perde para a almirante da\nreserva Eileen Laubacher por ~3.400 votos")]
+    for i, (st, c, txt) in enumerate(items):
+        y = 800 - i * 180
+        ax.text(80, y + 40, st, fontsize=34, color=c, fontweight="bold", va="center")
+        ax.text(80, y - 35, txt, fontsize=25, color=INK, va="center", linespacing=1.3)
+    ax.add_patch(FancyBboxPatch((80, 140), 920, 175, boxstyle="round,pad=0,rounding_size=18", color=LINE))
+    ax.text(120, 228, f"Câmara: das {hs['n']}, {hs['D']} ficaram com os Democratas e\n{hs['R']} com os Republicanos. "
+                      f"Mas {len(hs['flips_to_D'])} viraram para os\nDemocratas e {len(hs['flips_to_R'])} para os Republicanos.",
+            fontsize=24, va="center", linespacing=1.35)
+    save(fig, 8)
+
+    # 9 call to action
+    fig, ax = card(9, N)
     kicker(ax, "Quer ver o seu estado favorito?")
     ax.text(80, 950, "Cada distrito,\n2024 x 2026,\nnuma página\ninterativa", fontsize=70, fontweight="bold", va="center",
             linespacing=1.0)
     ax.add_patch(FancyBboxPatch((80, 480), 920, 180, boxstyle="round,pad=0,rounding_size=24", color=DEM))
     ax.text(540, 570, "Mande-me um Direct\nque te envio o link.", fontsize=44, color="white", fontweight="bold",
             ha="center", va="center", linespacing=1.2)
-    ax.text(80, 330, "Azul é Democrata, vermelho é Republicano.\nNenhum resultado em aberto foi estimado.\n"
+    ax.text(80, 330, "Azul é Democrata, vermelho é Republicano.\nTotais conferidos com a apuração da AP.\n"
                      "Código e dados abertos no GitHub.", fontsize=29, color=INK_2, va="center", linespacing=1.4)
     ax.text(80, 175, "github.com/JeffAirData", fontsize=30, color=INK, fontweight="bold", va="center")
-    save(fig, 8)
+    save(fig, 9)
 
-    (OUT / "legenda.md").write_text(f"""Eleições nos EUA 2026: a virada democrata, em números 🇺🇸📊
+    (OUT / "legenda.md").write_text(f"""Eleições nos EUA 2026: o resultado final, e as surpresas da reta final 🇺🇸📊
 
-Dois dias depois das eleições de meio de mandato, os Democratas já têm maioria na Câmara, no Senado e entre os governadores.
+A apuração terminou. Em 5 de novembro, {hs['n']} cadeiras da Câmara e {ss['n']} do Senado ainda estavam em aberto. O que veio depois:
+
+🗳️ Mississippi: Scott Colom vence por ~4.700 votos, oito dias depois da eleição. Primeiro senador negro do estado desde a Reconstrução.
+🗳️ Alasca: Mary Peltola vira a cadeira. Com Peggy Flanagan, as primeiras mulheres indígenas eleitas para o Senado.
+🗳️ Colorado: Lauren Boebert perde para Eileen Laubacher por ~3.400 votos.
 
 🏛️ Câmara (435 cadeiras)
 🔵 Democratas: {h24['D']} → {h26['D']}
 🔴 Republicanos: {h24['R']} → {h26['R']}
-⚪ Em aberto: {h26['open']}
 
 🏛️ Senado (100 cadeiras)
 🔵 Democratas: {sb['D']} → {s26['D']}
 🔴 Republicanos: {sb['R']} → {s26['R']}
-⚪ Em aberto: {s26['open']}
 
 🗺️ Governadores (50 estados)
 🔵 Democratas: {gb['D']} → {g26['D']}
 🔴 Republicanos: {gb['R']} → {g26['R']}
-⚪ Em aberto: {g26['open']}
 
-📉 Os Republicanos perdem de {lo} a até {hi} cadeiras na Câmara. Se passar de {-int(worst.change)}, é recorde desde 1946.
+📉 Os Republicanos perderam {loss} cadeiras na Câmara: a {rank}ª maior perda do partido do presidente desde 1946.
 
 👩 Mulheres na Câmara: as democratas foram de {w['D_2024']} para {w['D_2026']}; as republicanas, de {w['R_2024']} para {w['R_2026']}.
 
-Arraste para ver a série histórica e a representação de mulheres, hispânicos, indígenas e LGBTQ+ ➡️
+Arraste para ver a série histórica, a representação de mulheres, hispânicos, indígenas e LGBTQ+, e a reta final ➡️
 
-Resultados parciais de 5/11/2026, só para comparação.
+Totais conferidos com a apuração da AP de 13/12/2026.
 
 👉 Quer ver cada distrito do seu estado favorito? Mande-me um Direct que te envio o link.
 

@@ -1,0 +1,107 @@
+{{Short description|American politician (born 1983)}}
+{{Use mdy dates|date=November 2026}}
+{{Infobox officeholder
+| name               = Jake Johnson
+| image              = Jake Johnson MN (cropped 2).jpg
+| caption            = Johnson in 2026
+| state              = [[Minnesota]]
+| district           = {{ushr|MN|1|1st}}
+| term_start         = January 3, 2027
+| term_end           = 
+| succeeding         = [[Brad Finstad]]
+| predecessor        = [[Brad Finstad]]
+| successor          = 
+| birth_name          = Jacob Keith Johnson
+| birth_date         = {{birth date and age|1983|3|17}}
+| birth_place        = [[Stewartville, Minnesota]], U.S.
+| death_date         = 
+| death_place        = 
+| party              = [[Democratic Party (United States)|Democratic]] ([[Minnesota Democratic–Farmer–Labor Party|DFL]])
+| spouse             = Molly
+| children           = 4
+| education          = [[University of Wisconsin–La Crosse]] ([[Bachelor of Arts|BA]])
+| website            = {{url|https://www.jakejohnsonforcongress.com|Campaign website}}
+}}
+'''Jacob Keith Johnson''' (born March 17, 1983)<ref>{{cite web|url=https://www.minnpost.com/elections/2026/08/democrat-jake-johnson-a-teacher-tries-to-solve-the-difficult-math-in-a-red-district/|title=Democrat Jake Johnson, a teacher, tries to solve the difficult math in a red district|website=MinnPost|last1=Radelat|first1=Ana|last2=Arola|first2=Brian|date=August 3, 2026}}</ref><ref>{{cite web |title=Jake Johnson - D Minnesota, 1st, Candidate - Biography {{!}} LegiStorm |url=https://www.legistorm.com/person/bio/549282/Jacob_Keith_Johnson.html |website=www.legistorm.com |access-date=November 27, 2026 |language=en}}</ref> is an American politician and educator from [[Minnesota]] who is the [[United States House of Representatives|U.S. representative-elect]]  for [[Minnesota's 1st congressional district]]. He was elected in [[2026 United States House of Representatives elections in Minnesota|2026]], defeating incumbent [[Brad Finstad]].<ref>{{cite news|url=https://lakesarearadio.net/2026/12/09/772868/|title=Republican Incumbent Brad Finstad Concedes In Minnesota’s 1st Congressional District Race, Officially Loses To Democrat Jake Johnson|first=Alex|last=Carmenaty|work=KDLM|date=December 9, 2026|accessdate=December 9, 2026}}</ref>
+
+==Early life and career==
+Johnson is from [[Stewartville, Minnesota]], where he was one of 11 children.<ref name=keyc>{{cite web|last=Berg|first=Evan|title=Minnesota Congressional District One Candidate Profile: Who is Jake Johnson?|publisher=KEYC|date=October 8, 2026|url=https://www.keyc.com/2026/10/08/minnesota-congressional-district-one-candidate-profile-who-is-jake-johnson/|access-date=October 26, 2026}}</ref> He graduated from the [[University of Wisconsin–La Crosse]]  and moved to [[Rochester, Minnesota]], where he became a teacher in Rochester Public Schools.<ref>{{cite web|last=Bunge|first=Mike|title=Rochester educator is running for Congress|website=KIMT News 3|date=April 17, 2025|url=https://www.kimt.com/news/local/rochester-educator-is-running-for-congress/article_285b5727-fd50-4d69-bffd-74a69b6fa7e2.html|access-date=October 26, 2026}}</ref> Johnson worked as a math teacher at [[John Marshall High School (Minnesota)|John Marshall High School]] for 16 years and [[Mayo High School]] for four years.<ref name=campaign/>
+
+==U.S. House of Representatives==
+In April 2025, Johnson declared his candidacy for the [[Minnesota Democratic–Farmer–Labor Party]] nomination for the [[United States House of Representatives]] in {{ushr|MN|1}} against [[Brad Finstad]].<ref name=campaign>{{cite web|last=Shearer|first=Jordan|title=Mayo High School teacher Jake Johnson announces campaign for U.S. Congress|publisher=Rochester Post Bulletin|date=April 17, 2025|url=https://www.postbulletin.com/news/local/mayo-high-school-teacher-jake-johnson-announces-campaign-for-u-s-congress|access-date=October 26, 2026}}</ref>
+
+In the [[2026 United States House of Representatives elections in Minnesota#District 1|2026 midterm elections]], Johnson won the [[DFL]] primary with over 80% of the vote.<ref name=primary>{{cite web|title=Results for U.S. Representative District 1|url=https://electionresults.sos.mn.gov/Results/Index?ersElectionId=200&scenario=USRepresentative&districtId=556|date=August 19, 2026|website=Minnesota Secretary of State}}</ref> In the general election, unofficial results showed he led Finstad by 323 votes, a difference of less than 0.1% of all votes cast.<ref name=general>{{cite web|title=Results for U.S. Representative District 1|url=https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative&districtId=556|date=November 5, 2026|website=Minnesota Secretary of State}}</ref><ref name=how-he-won>{{cite web|url=https://www.minnpost.com/elections/2026/11/how-jake-johnson-closed-the-gap-on-brad-finstad-in-minnesotas-1st-district/|last=Arola|first=Brian|title=How Jake Johnson closed the gap on Brad Finstad in Minnesota's 1st District|date=November 5, 2026|access-date=November 5, 2026|website=MinnPost}}</ref> According to the ''[[MinnPost]]'', he did better than previous Democratic candidates in rural areas and won huge margins in [[Olmsted County]] and [[Rochester, MN|Rochester]], respectively the biggest county and city in the district.<ref name=how-he-won></ref> On November 19, 2026, the State Canvassing Board officially certified Johnson as the winner.<ref>{{cite news|last=Longworth|first=Nick|title=MN 1st Congressional District race: Results certified, recount lingers|date=November 19, 2026|publisher=MSN|url=https://www.msn.com/en-us/news/other/mn-1st-congressional-district-race-results-certified-recount-lingers/ar-AA2hO9g4|access-date=November 19, 2026}}</ref> Finstad requested a recount,<ref>{{cite news|last1=Kite|first1=Allison|last2=Kashiwagi|first2=Sydney|title=Rep. Brad Finstad requests recount in bid to hold southern Minnesota seat|publisher=MSN|date=November 19, 2026|url=https://www.msn.com/en-us/news/other/rep-brad-finstad-requests-recount-in-bid-to-hold-southern-minnesota-seat/ar-AA2hOQfL|access-date=November 19, 2026}}</ref> and Johnson's victory was affirmed following the recount, which took place from November 30 to December 3.<ref>{{cite web|last=Negen|first=Cole|title=Jake Johnson wins CD-1 election after state-funded recount|publisher=KTTC|date=December 3, 2026|url=https://www.kttc.com/2026/12/03/jake-johnson-wins-cd-1-election-after-state-funded-recount/|access-date=December 4, 2026}}</ref><ref>{{Cite news |last=Yoon |first=John |date=2026-12-04 |title=Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount |url=https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html |url-status=live |access-date=2026-12-04 |work=[[The New York Times]] |language=en-US |issn=0362-4331}}</ref>
+
+==Political positions==
+Johnson has stated that Democrats in Congress must quickly move to bring prices down and end the [[2026 Iran War]], or else his seat could flip back to Republican control. He believes that the same applies to [[Sam Forstag]] and [[Zach Dembo]]'s seats.{{cn|date=December 2026}}
+
+Johnson supports restricting offensive, but not defensive, aid to Israel. He is skeptical of the implementation of [[Medicare for All]], believing a financial plan to pay for it must be established before he could commit support. His priorities are focusing on environmentalism, infrastructure, employment, wages, and funding public schools.<ref>{{cite news|title=House Democrat #260 has a warning for his party|date=December 2, 2026|publisher=Politico|url=https://www.politico.com/news/2026/12/02/house-democrat-260-has-a-warning-for-his-party-01187948|access-date=December 4, 2026}}</ref> He is a fiscal conservative, and ran as a centrist.<ref>{{cite news|title=Democrat Jake Johnson, a teacher, tries to solve the difficult math in a red district|publisher=Minnpost|date=August 3, 2026|url=https://www.minnpost.com/elections/2026/08/democrat-jake-johnson-a-teacher-tries-to-solve-the-difficult-math-in-a-red-district/|access-date=December 8, 2026}}</ref>
+
+==Personal life==
+Johnson's wife, Molly, also grew up in Stewartville.<ref name=keyc/>
+
+==Electoral history==
+{{Election box begin no change|title=[[2026 United States House of Representatives elections in Minnesota#District 1|2026 Minnesota's 1st congressional district election]] <br />Democratic (DFL) primary results}}
+{{Election box winning candidate with party link no change|party=Minnesota Democratic–Farmer–Labor Party|candidate=[[Jake Johnson (Minnesota politician)|Jake Johnson]]|votes=47,255|percentage=81.7}}
+{{Election box candidate with party link no change|party=Minnesota Democratic–Farmer–Labor Party|candidate=Alex Eaton|votes=10,616|percentage=18.3}}
+{{Election box total no change|votes=57,871|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change
+| title = [[2026 United States House of Representatives elections in Minnesota#District 1|2026 Minnesota's 1st congressional district election]]
+}}
+{{Election box winning candidate with party link no change
+| candidate  = [[Jake Johnson (Minnesota politician)|Jake Johnson]]
+| party      = Minnesota Democratic–Farmer–Labor Party
+| votes      = 163,056
+| percentage = 50.0
+}}
+{{Election box candidate with party link no change
+| candidate = [[Brad Finstad]] (incumbent)
+| party      = Republican Party (United States)
+| votes      = 162,733
+| percentage = 49.9
+}}
+{{Election box write-in with party link no change
+| votes      = 391
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes      = 326,180
+| percentage = 100.0
+}}
+{{Election box gain with party link no change
+ | winner = Minnesota Democratic-Farmer-Labor Party
+ | loser      = Republican Party of Minnesota
+}}
+{{Election box end}}
+
+==External links==
+*[https://www.jakejohnsonforcongress.com/ Campaign website]
+
+==References==
+{{reflist}}
+
+{{s-start}}
+{{s-par|us-hs}}
+{{s-bef|before=[[Brad Finstad]]}}
+{{s-ttl|title=Member of the [[List of United States representatives from Minnesota|U.S. House of Representatives]]<br>from [[Minnesota's 1st congressional district]]|years=Taking office 2027<!-- –present -->}}
+{{s-non|reason=Elect}}<!-- {{s-inc}} -->
+{{s-end}}
+<!-- {{MN-FedRep}}
+{{Current U.S. representatives}}
+{{USCongRep-start |congresses=120th–present [[United States Congress]] |state=[[Minnesota's congressional delegations|Minnesota]]}}
+{{USCongRep/MN/120}}
+{{USCongRep-end}} -->
+{{DEFAULTSORT:Johnson, Jake}}
+[[Category:1980s births]]
+[[Category:People from Stewartville, Minnesota]]
+[[Category:21st-century American educators]]
+[[Category:21st-century Minnesota politicians]]
+[[Category:21st-century United States representatives]]
+[[Category:American high school teachers]]
+[[Category:Democratic Party United States representatives from Minnesota]]
+[[Category:Living people]]
+[[Category:Minnesota Democrats]]
+[[Category:Schoolteachers from Minnesota]]
+[[Category:University of Wisconsin–La Crosse alumni]]
+[[Category:Year of birth missing (living people)]]

@@ -8,6 +8,7 @@ first-time winners identified so far. A new member counts only when a source nam
 """
 from __future__ import annotations
 
+import difflib
 import re
 from pathlib import Path
 
@@ -19,6 +20,7 @@ from parse_historian import TERRITORIES
 
 WIKI_NATIVE = RAW / "w_List_of_Native_Americans_in_the_United_States_Congress.wiki"
 WIKI_HISP = RAW / "w_List_of_Hispanic_and_Latino_Americans_in_the_United_States_Congress.wiki"
+WIKI_BLACK = RAW / "w_List_of_African-American_United_States_representatives.wiki"
 WIKI_LGBTQ = RAW / "w_List_of_LGBTQ_members_of_the_United_States_Congress.wiki"
 # first-time 2026 House winners from the groups below that news reports name; each is checked against the results
 PRESS_NEW = {
@@ -34,7 +36,7 @@ PRESS_SOURCES = {
 def native_series() -> pd.DataFrame:
     """Native Americans in the House at the opening of each Congress, from the article's histograph."""
     t = WIKI_NATIVE.read_text(encoding="utf8")
-    sec = t[t.index("== House of Representatives =="):]
+    sec = t[re.search(r"^==\s*House of Representatives\s*==\s*$", t, re.M).start():]
     sec = sec[sec.index("===Histograph==="):]
     sec = sec[:sec.index("\n|}")]
     pts = [(pd.Timestamp(d.strip()), int(n)) for d, n in re.findall(r"\n\|([A-Z][a-z]+ \d{1,2}, \d{4})\s*\n\|(\d+)", sec)]
@@ -80,8 +82,10 @@ def main() -> None:
             new_names = [w for w in h26[h26.called].winner if any(w.replace("í", "i") == e.replace("í", "i") for e in elect)]
             src = "Wikipedia, lista de hispânicos no Congresso (seção de eleitos)"
         else:
-            new_names = [n for s, n in PRESS_NEW["black"] if ((h26.state == s) & (h26.winner == n)).any()]
-            src = PRESS_SOURCES["black"]
+            elect = elect_section(WIKI_BLACK, "====Representatives-elect====")
+            # the list and the election article sometimes spell a name differently (Donovan / Donavan McKinney)
+            new_names = [w for w in h26[h26.called].winner if difflib.get_close_matches(w, elect, n=1, cutoff=0.9)]
+            src = "Wikipedia, lista de deputados afro-americanos (seção de eleitos)"
         rows.append(dict(group=g, elected_2024=e24, reelected=int(stt.get("re-elected", 0)),
                          left=int(stt.get("left the House", 0)), uncalled=int(stt.get("race uncalled", 0)),
                          new_identified=len(new_names), new_names="; ".join(new_names), new_source=src))

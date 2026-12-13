@@ -5,9 +5,9 @@
   "open": 0
  },
  "house_2026": {
-  "D": 246,
-  "R": 146,
-  "open": 43
+  "D": 260,
+  "R": 175,
+  "open": 0
  },
  "senate_before": {
   "D": 47,
@@ -15,9 +15,9 @@
   "open": 0
  },
  "senate_2026": {
-  "D": 53,
+  "D": 56,
   "R": 44,
-  "open": 3
+  "open": 0
  },
  "gov_before": {
   "D": 24,
@@ -25,44 +25,79 @@
   "open": 0
  },
  "gov_2026": {
-  "D": 27,
-  "R": 19,
-  "open": 4
+  "D": 30,
+  "R": 20,
+  "open": 0
  },
  "senate_flips_to_D": [
+  "Alaska",
   "Iowa",
   "Kansas",
   "Maine",
+  "Mississippi",
   "North Carolina",
   "Ohio (special)",
   "South Carolina",
   "Texas"
  ],
  "gov_flips_to_D": [
+  "Alaska",
   "Georgia",
   "Iowa",
   "Nevada",
   "Ohio",
   "Texas"
  ],
- "senate_open": [
-  "Alaska",
-  "Michigan",
-  "Mississippi"
- ],
- "gov_open": [
-  "Alaska",
-  "California",
-  "Kansas",
-  "Oklahoma"
- ],
- "house_flips_to_D": 44,
- "house_flips_to_R": 2,
+ "senate_open": [],
+ "gov_open": [],
+ "house_flips_to_D": 53,
+ "house_flips_to_R": 4,
  "women": {
   "D_2024": 94,
   "R_2024": 31,
-  "D_2026": 109,
-  "R_2026": 15,
-  "unknown": 11
+  "D_2026": 117,
+  "R_2026": 18,
+  "unknown": 8
+ },
+ "late": {
+  "Governor": {
+   "n": 4,
+   "D": 3,
+   "R": 1,
+   "flips_to_D": [
+    "Alaska"
+   ],
+   "flips_to_R": []
+  },
+  "House": {
+   "n": 43,
+   "D": 14,
+   "R": 29,
+   "flips_to_D": [
+    "AZ-1",
+    "CO-4",
+    "CO-5",
+    "MN-1",
+    "NC-3",
+    "NC-5",
+    "OH-10",
+    "TN-4"
+   ],
+   "flips_to_R": [
+    "LA-6",
+    "ME-2",
+    "TN-9"
+   ]
+  },
+  "Senate": {
+   "n": 3,
+   "D": 3,
+   "R": 0,
+   "flips_to_D": [
+    "Alaska",
+    "Mississippi"
+   ],
+   "flips_to_R": []
+  }
  }
 }

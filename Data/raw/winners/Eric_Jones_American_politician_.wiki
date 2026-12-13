@@ -1,0 +1,81 @@
+{{short description|American politician}}
+{{Use American English|date=November 2026}}
+{{Use mdy dates|date=November 2026}}
+{{Infobox officeholder
+|name = Eric Jones
+|image = Rep-elect Eric Jones, New Member Orientation (2026).jpg
+|caption = Jones in 2026
+|state = [[California]]
+|district = {{ushr|CA|4|4th}}
+|term_start = January 3, 2027
+|term_end = 
+|succeeding = [[Mike Thompson]]
+|predecessor = [[Mike Thompson]]
+|successor = 
+|birth_name = Eric William Jones
+|birth_date = {{birth date and age|1990|11|9}}
+|birth_place = [[Maine]], U.S.
+|death_date = 
+|death_place = 
+|party = [[Democratic Party (United States)|Democratic]]
+|spouse = Rachel Vineberg
+|children = 2
+|education = [[Yale University]] ([[Bachelor of Arts|BA]])
+|website = {{url|ericjones.us|Campaign website}}
+}}
+'''Eric William Jones''' (born November 9, 1990)<ref>{{cite web |title=Facebook |url=https://www.facebook.com/reel/969506419137910/ |website=www.facebook.com}}</ref><ref>{{cite web | title=North Bay congressional race highlights generational clash | date=October 27, 2026 | first= Tom |last= Vacar |url=https://www.ktvu.com/news/generational-clash-north-bay-congressional-race-longtime-rep-mike-thompson-faces-wealthy-challenger |publisher = KTVU FOX 2
+}}</ref> is an American politician, nonprofit executive, and former venture capitalist who is the member-elect to the [[United States House of Representatives]] for {{ushr|CA|4}}.<ref>{{Cite web |last=Miranda |first=Matthew |date=November 13, 2026 |title=Eric Jones unseats Rep. Mike Thompson for Northern California congressional seat |url=https://www.sacbee.com/news/politics-government/capitol-alert/article318001087.html |website=[[Sacramento Bee]]}}</ref> He is a member of the [[Democratic Party (United States)|Democratic Party]].
+
+== Early life, education and career ==
+Jones grew up in [[Maine]]. His father was a disabled veteran. He studied finance at [[Yale University]] on a full scholarship.<ref name="Garofoli2025-1">{{Cite web |last=Garofoli |first=Joe |date=August 22, 2025 |title=Can Steve Kerr, influencers and VC cash save the Democratic Party? A new group hopes so |url=https://www.sfchronicle.com/politics/joegarofoli/article/american-dream-institute-democrat-20824926.php |access-date=November 14, 2026 |website=San Francisco Chronicle |language=en}}</ref> He moved to San Francisco after college<ref>{{Cite web |title=Former venture capitalist unseats Rep. Mike Thompson |url=https://www.politico.com/news/2026/11/13/former-venture-capitalist-unseats-mike-thompson-01160488 |access-date=November 14, 2026 |website=POLITICO |language=en|first=Blake|last=Jones|date= November 13, 2026}}</ref> and became a partner at [[Dragoneer Investment Group]] in California.<ref name="Garofoli2025-1" />
+
+== Early Political career ==
+In August 2025, Jones launched the American Dream Institute, an organization focused on reaching out to young, working-class voters in support of the [[Democratic Party (United States)|Democratic Party]]. He contributed $1 million to establish the organization and left his venture capital career to focus on its operations. The institute's advisory board included people such as political strategist [[Chuck Rocha]] and basketball coach [[Steve Kerr]].<ref name="Garofoli2025-1" />
+
+== United States House of Representatives ==
+
+=== 2026 election ===
+{{See also|2026 United States House of Representatives elections in California (districts 1–26)#District 4|label 1=2026 California's 4th congressional district election}}On September 9, 2025, Eric Jones announced he would run for Congress in California’s 4th congressional district.<ref>{{Cite web |date=10 September 2025 |title=San Francisco Chronicle |url=https://www.facebook.com/SFChronicle/posts/eric-jones-a-former-venture-capitalist-who-lives-in-napa-announced-tuesday-that/1325608839610523/ |url-status=live |access-date=4 December 2026 |website=Facebook}}</ref> He was taking on the 75 year old, 14 term incumbent [[Mike Thompson]]. The district, like many others in California, had been heavily redrawn as a result of the mid-decade redistricting in the state following the passage of [[2025 California Proposition 50|proposition 50]].<ref name="Luchs2026-1">{{Cite web |last=Luchs |first=David |date=16 November 2026 |title=Eric Jones defeated incumbent Mike Thompson in the general election for California's 4th Congressional District |url=https://news.ballotpedia.org/2026/11/16/eric-jones-d-defeated-incumbent-mike-thompson-d-in-the-general-election-for-californias-4th-congressional-district/ |url-status=live |access-date=4 December 2026 |website=Ballotpedia}}</ref><ref name="Mccracken2026-1">{{Cite web |last=Mccracken |first=Ford |date=12 November 2026 |title=Jones ousts House Democrat in California |url=https://thehill.com/homenews/campaign/6217945-jones-wins-california-house-race/ |url-status=live |access-date=4 December 2026 |website=The Hill}}</ref> Thompson was widely backed by a majority of [[California's congressional delegations|California's congressional delegation]],<ref>{{Cite web |date=2026-01-08 |title=2026 Endorsement Tracker |url=https://votehub.com/2026-endorsements |access-date=2026-12-04 |website=VoteHub |language=en}}</ref> while Jones had received the endorsement of the progressive activist organisation [[Our Revolution]]. During the campaign, Thompson tried to present himself as proponent of [[Gun violence prevention programs in the United States|gun-violence prevention]] and fiscal responsibility, while Jones focused heavily on fighting [[corruption]] and lowering the cost of everyday life. At the same time, Jones ran a campaign centred on reaching voters, particularly younger ones, who had been disaffected and whom he claims both major parties have lost in recent years.<ref name="Luchs2026-1" /><ref name="Mccracken2026-1" /> 
+[[File:2026 California's 4th congressional district election results map by county.svg|thumb|'''Jones:''' {{legend0|#51C2C2|50–60%}} {{legend0|#2AACAC|60–70%}}
+
+'''Thompson:''' {{legend0|#7996e2|50–60%}}|255x255px]]
+Jones placed second in the [[open primary]] on June 2 with 22.2% of the vote, finishing behind Thompson's 40.9% and just ahead of Republican Ray Riehle, who garnered 20.7%.<ref name="Luchs2026-1" /> This meant that Jones and Thompson would advance to general election to face off despite being from the same party. Riehle, after not advancing to the general election, wrote in a written statement on Facebook: "Now we face a clear choice: Sit out the race because both are Democrats, or vote for the Democrat who most shares our values and will stand up to the corrupt democratic establishment in Washington."<ref>{{Cite web |date=18 August 2025 |title=Facebook |url=https://www.facebook.com/RayRiehleforCA/posts/dear-friends-and-supportersas-you-know-my-campaign-did-not-advance-to-the-novemb/1043574918286150/ |access-date=4 December 2026 |website=Facebook}}</ref> before proceeding to endorse Jones. Jones and Riehle first met at a debate in May 2025 and in the following weeks they met for dinner at Jones' home.<ref>{{Cite web |last=Miranda |first=Mathew |date=17 August 2025 |title=California Democrat gains backing of former GOP opponent in race for Congress |url=https://www.sacbee.com/news/politics-government/capitol-alert/article316910509.html |url-status=live |access-date=4 December 2026 |website=The Sacramento Bee}}</ref>
+
+In the general election, Eric Jones successfully defeated 14-term incumbent Mike Thompson by 5 [[Percentage point|percentage points]] in what many dubbed a generational change.<ref name="Mccracken2026-1" /> Thompson was one of only 2 Democratic incumbents nation-wide to lose in the general election during the 2026 cycle.<ref name="Mccracken2026-1" />
+
+=== Tenure ===
+Jones will be sworn into the [[United States House of Representatives]] on January 3, 2027, as part of the [[120th United States Congress|120th Congress]].
+
+== Personal life ==
+Jones is married to Rachel, an architect. The couple moved from San Francisco to Sonoma in 2020. In 2021, following the birth of their son, who had a serious heart defect, they relocated to Napa for a quieter pace of life while remaining within driving distance of his medical team at the [[University of California, San Francisco]].<ref>{{Cite web |date=November 14, 2026 |title=Eric Jones Unseats Longtime Napa Valley Rep. Mike Thompson in Democratic Shakeup |url=https://www.kqed.org/news/12107102/early-results-show-rep-mike-thompson-in-tight-race-with-challenger-eric-jones |access-date=November 14, 2026|website=KQED |first1= Izzy |last1= Bloom |first2= Gabe |last2= Meline |language=en}}</ref>
+
+Jones and his wife established the Rachel and Eric Jones Foundation to support initiatives in health care, education, and the arts.<ref>{{Cite web |date=September 9, 2025 |title=Why rival Democrat Eric Jones thinks he can unseat Mike Thompson, North Bay's senior congressman |url=https://www.pressdemocrat.com/2025/09/09/why-rival-democrat-eric-jones-thinks-he-can-unseat-mike-thompson-north-bays-senior-congressman/ |access-date=November 14, 2026 |website=The Press Democrat |language=en-US|first= Phil|last= Barber}}</ref>
+
+== References ==
+{{Reflist}}
+==External links==
+
+{{s-start}}
+{{s-par|us-hs}}
+{{s-bef|before=[[Mike Thompson]]}}
+{{s-ttl|title=Member of the [[List of United States representatives from California|U.S. House of Representatives]]<br>from [[California's 4th congressional district]]|years=Taking office 2027<!-- –present -->}}
+{{s-non|reason=Elect<!-- inc -->}}
+{{s-end}}
+
+<!-- {{CA-FedRep}}
+{{Current U.S. representatives}}
+{{USCongRep-start |congresses=120th–present [[United States Congress]] |state=[[California's congressional delegations|California]]}}
+{{USCongRep/CA/120}}
+{{USCongRep-end}} -->
+
+{{DEFAULTSORT:Jones, Eric}}
+[[Category:1990s births]]
+[[Category:21st-century California politicians]]
+[[Category:21st-century United States representatives]]
+[[Category:American businesspeople]]
+[[Category:American nonprofit executives]]
+[[Category:California Democrats]]
+[[Category:Democratic Party United States representatives from California]]
+[[Category:Living people]]
+[[Category:People from Napa, California]]
+[[Category:Yale College alumni]]

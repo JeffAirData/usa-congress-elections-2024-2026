@@ -1,0 +1,174 @@
+{{Short description|American politician (born 1991)}}
+{{Use mdy dates|date=November 2026}}
+{{Infobox officeholder
+| name               = Kristina Knickerbocker
+| image=Kristina Knickerbocker Nov 2026.jpg
+| caption=Knickerbocker in 2026
+| state              = [[Ohio]]
+| district           = {{ushr|OH|10|10th}}
+| term_start         = January 3, 2027
+| term_end           = 
+| succeeding         = [[Mike Turner]]
+| predecessor        = [[Mike Turner]]
+| successor          = 
+| birth_name=Kristina Nicole Montgomery
+| birth_date         = {{birth date and age|1991|1|16}}
+| birth_place        = [[Los Angeles County, California]], U.S.
+| death_date         = 
+| death_place        = 
+| party              = [[Democratic Party (United States)|Democratic]]
+| spouse             = {{marriage|Bret Knickerbocker|2018}}
+| children           = 2
+| education          = {{ubl |[[University of Southern California]] (attended) |[[Azusa Pacific University]] ([[Bachelor of Science|BS]]) |[[Ohio State University]] ([[Master of Science|MS]])}}
+| branch             = [[United States Air Force]]
+| service_years      = 2015–2025
+| rank               = [[Major (United States)|Major]]
+| unit               = [[88th Air Base Wing]]<br>[[445th Airlift Wing|445th Aeromedical Staging Squadron]]
+| website            = {{url|https://kristinaknickerbocker.com|Campaign website}}
+}}
+'''Kristina Nicole Knickerbocker''' ({{nee}} '''Montgomery''';{{Sfn|LegiStorm (Knickerbocker)}} born January 16, 1991) is the member-elect of the [[United States House of Representatives]] for {{ushr|OH|10}}, based in [[Dayton, Ohio|Dayton]]. A member of the [[Democratic Party (United States)|Democratic Party]], she is a [[nurse practitioner]].{{Sfn|WHIO-TV (Horn), Nov 5,|2026}}
+
+== Early life and career ==
+Knickerbocker was born in Los Angeles County, California, on January 16, 1991.{{Sfn|LegiStorm (Knickerbocker)}} She studied at the [[University of Southern California]], finished her bachelor's degree at [[Azusa Pacific University]] in 2014,{{Sfn|''Inland Valley Daily Bulletin'', Dec. 18,|2014}} and earned a master's degree at [[Ohio State University]].{{Sfn|''Dayton Daily News'' (Gnau), Apr 2,|2026}}{{Sfn|''Dayton Daily News'' (Gnau), Oct 3,|2026}}
+
+Knickerbocker served in the [[United States Air Force]] and was stationed at [[Wright-Patterson Air Force Base]], serving with the [[88th Air Base Wing]] and [[445th Airlift Wing|445th Aeromedical Staging Squadron]]. She settled in [[Yellow Springs, Ohio]], near Wright-Patterson.{{Sfn|YSNews.com (Dixon), Apr 24,|2026}}
+
+== U.S. House of Representatives ==
+{{main|2026 United States House of Representatives elections in Ohio#District 10|l1 = 2026 Ohio's 10th congressional district election}}
+In January 2026, Knickerbocker announced her candidacy for [[Ohio's 10th congressional district]].{{Sfn|WKEF (Herman), Jan 14,|2026}} During her campaign, she advocated reducing the health risks of air pollution, extreme heat, and unsafe drinking water, particularly in underserved communities.{{Sfn|LCV,|2026}} In May, she won the Democratic primary against five other candidates.{{Sfn|''Fairborn Daily Herald'' (Espinosa), May 6,|2026}} 
+
+In the November 3 general election, Knickerbocker defeated 12-term Republican incumbent [[Mike Turner]] by 4,900 votes.{{Sfn|''Dayton Daily News'' (Gnau), Nov 4,|2026|pp=1A & 10A}}{{Sfn|WHIO-TV (Horn), Nov 5,|2026}} She lost [[Greene County, Ohio|Greene County]] and the district's portion of [[Butler County, Ohio|Butler County]], but won [[Montgomery County, Ohio|Montgomery County]], which has as many people as the rest of the district, by around 19,000 votes.{{Sfn|NBC News, Nov 3,|2026}} When she takes office in January 2027, she will be only the fifth person to hold the seat since 1951 (the district was numbered the 3rd until 2013).
+
+== Personal life ==
+She has been married to Bret Knickerbocker since 2018. They have two children.{{Sfn|LegiStorm (Knickerbocker)}}
+
+==Electoral history==
+{{Election box open primary begin no change|title=2026 Ohio's 10th congressional district election<ref>{{cite web | title=Secretary of State Data Portal | website=Ohio Secretary of State Data Portal | url=https://data.ohiosos.gov/portal/election-dashboards | ref={{sfnref|Ohio Secretary of State Data Portal}} | access-date=December 6, 2026}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Kristina Knickerbocker|votes=14,824|percentage=32.7}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Janice Beckett|votes=11,766|percentage=25.9}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=David Esrati|votes=5,829|percentage=12.8}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Jan Kinner|votes=5,601|percentage=12.3}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Tony Pombo|votes=3,754|percentage=8.3}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Manuel Foggie|votes=3,606|percentage=8.0}}
+{{Election box total no change|votes=45,380|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Kristina Knickerbocker
+  |votes      = 153,660
+  |percentage = 49.61
+  |change = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Mike Turner]] (incumbent)
+  |votes      = 146,906
+  |percentage = 47.43
+  |change = 
+}}
+{{Election box candidate with party link no change
+  |party      = Libertarian Party (United States)
+  |candidate  = Thomas McMasters 
+  |votes      = 9,147
+  |percentage = 2.95
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 309,713
+  |percentage = 100.00
+}}
+{{Election box gain with party link no swing
+| winner = Democratic Party (United States)
+| loser = Republican Party (United States)
+}}
+{{Election box end}}
+
+== Notes ==
+{{reflist|25em}}
+== References ==
+{{refbegin|30em|indent=yes}}
+<!--D-->
+* {{cite book |title=[[Dayton Daily News]] |location=[[Dayton, Ohio]]}} {{ISSN|0897-0920}}; {{OCLC|232118157|show=all}}.
+    <ol type="i" start="1">
+    <ol type="i" start="1">
+    <li>{{Cite web |ref={{SfnRef|''Dayton Daily News'' (Gnau), Apr 2,|2026}} |date=April 2, 2026 |orig-date=updated Apr 3, 2026|last1=Gnau |first1=Thomas |title='''Election 2026:''' Six Democrats on May Ballot Vying to Face Rep. Turner in November |url=https://www.daytondailynews.com/local/election-2026-six-democrats-on-may-ballot-vying-to-face-rep-turner-in-november/article_4b8fe2b6-bafa-41ef-a92e-c2d34c62d336.html |edition=blog }} {{free access}}</li>
+    <li>{{Cite web |ref={{SfnRef|''Dayton Daily News'' (Gnau), Oct 3,|2026}} |date=October 3, 2026 |orig-date=updated October 19, 2026 |last1=Gnau |first1=Thomas |title=Who Should Represent Dayton Area in Congress? Here's Who's on the Ballot |url=https://www.daytondailynews.com/local/who-should-represent-dayton-area-in-congress-here-s-who-s-on-the-ballot/article_fcf16566-d216-57f7-a82e-6f47f5aa616d.html |edition=blog }} {{free access}}</li>
+    <li>{{cite book |date=October 8, 2026 |last1=Gnau |first1=Thomas |title=''"'''Election 2026:''' Three Running to Represent Ohio's Redrawn 10th in Congress"'' |edition=digital/print version of October 3, 2026, blog |volume=149, no. 360 |page=6 (section A) }}</li>
+        <ol type="a" start="1">
+        <li>{{cite book |title=''Via Newspapers.com'' |url=https://www.newspapers.com/image/1393878220/ |url-access=subscription }}</li>
+        <li>Via {{ProQuest|3397885170|url-access=subscription}} (collection → Historical Newspapers: Global)</li></ol>
+    <li>{{cite web |ref={{SfnRef|''Dayton Daily News'' (Gnau), Nov 4,|2026}} |date=November 4, 2026 |orig-date=updated November 4, 2026 |last1=Gnau |first1=Thomas |title=Knickerbocker Declares Victory Over Turner |url=https://www.daytondailynews.com/local/knickerbocker-declares-victory-over-turner/article_a92bfa17-40e2-5964-9979-40f92b6d437f.html |edition=blog }} {{free access}}</li>
+    <li>{{cite book |date=November 5, 2026 |last1=Gnau |first1=Thomas |title='''''"Election 2026:''' Turner Trailing in Tight House Race – Landsman, Leonard Win in Warren and Clark Counties"'' |edition=digital/print version of November 4, 2026, blog |volume=150, no. 23 |pages=1 & 10 (section A) }}</li>
+        <ol type="a" start="1">
+        <li>Via {{ProQuest|3409675973|url-access=subscription}} (collection → Historical Newspapers: Global)</li></ol></ol></ol>
+
+<!--F-->
+* {{Cite web |ref={{SfnRef|''Fairborn Daily Herald'' (Espinosa), May 6,|2026}}|date=May 6, 2026 |last1=''Fairborn Daily Herald'' |author1-link=Fairborn Daily Herald |last2=Espinosa |first2=Jacob |title=Knickerbocker Wins Dem Primary |url=https://www.fairborndailyherald.com/2026/05/06/knickerbocker-wins-dem-primary/ |edition=blog |location=[[Fairborn, Ohio]]}} {{free access}} {{OCLC|17358734|show=all}}.
+
+<!--I-->
+* {{cite book |title=[[Inland Valley Daily Bulletin]] |location=[[Ontario, California]]}} {{LCCN|sn96064434}}; {{OCLC|27008841|show=all}}, {{OCLC|947078831|show=all}} (blog eds.).
+    <ol type="i" start="1">
+    <ol type="i" start="1">
+    <li>{{cite news |ref={{SfnRef|''Inland Valley Daily Bulletin'', Dec. 18,|2014|p=}} |date=December 18, 2014 |title=Area Residents Gain College Honors, Degrees }}</li>
+        <ol type="a" start="1">
+        <li>{{cite book |title=''Via Internet Archive'' |url=https://www.dailybulletin.com/social-affairs/20141218/area-residents-gain-college-honors-degrees/ |type=[[Wayback Machine]] |url-status=dead |archive-url=https://web.archive.org/web/20261121043846/https://www.dailybulletin.com/2014/12/18/area-residents-gain-college-honors-degrees/ |archive-date=November 21, 2026 }} {{free access}}</li></ol></ol></ol>
+
+<!--L-->
+* {{cite book |ref={{SfnRef|LCV,|2026}} |last1=LCV (League of Conservation Voters) |author1-link=League of Conservation Voters |title=''Bio: "House Representative Kristina Knickerbocker, OH-10"'' |url=https://www.lcv.org/bio/kristina-knickerbocker/ |url-status=live |access-date=November 20, 2026 |archive-url=https://web.archive.org/web/20261121003928/https://www.lcv.org/bio/kristina-knickerbocker/ |archive-date=November 21, 2026 }} {{free access}}
+
+* {{cite web |ref={{SfnRef|LegiStorm (Knickerbocker)}} |last1=LegiStorm |author1-link=LegiStorm |title=Incoming Rep. Kristina Knickerbocker |url=https://www.legistorm.com/person/bio/586819/Kristina_Nicole_Knickerbocker.html |url-access=subscription |access-date=November 20, 2026}}
+
+<!--N-->
+* {{cite news |ref={{SfnRef|NBC News, Nov 3,|2026}} |date=November 3, 2026 |last1=NBC News |author1-link= NBC News |title=Ohio House District 10 midterm election results |url=https://www.nbcnews.com/politics/2026-elections/ohio-us-house-district-10-results}} {{free access}}
+
+<!--W-->
+* {{cite news |ref={{SfnRef|WHIO-TV (Horn), Nov 5,|2026}} |date=November 5, 2026 |last1=WHIO-TV |author1-link=WHIO-TV |last2=Horn |first2=Noelle |title=Election 2026: Kristina Knickerbocker to Represent Dayton in Congress, AP Reports |url=https://www.whio.com/news/local/election-2026-kristina-knickerbocker-represent-dayton-congress-ap-reports/HXJIRRGI5ZAKLELLNDIPAEYSTE/ }} {{free access}}
+
+* {{cite web |ref={{SfnRef|WKEF (Herman), Jan 14,|2026}} |date=January 14, 2026 |last1=WKEF TV (channel 22) |author1-link=WKEF |last2=Herman |first2=Kaitlyn |title=Kristina Knickerbocker Enters Race Against Mike Turner for Seat in Congress |url=https://dayton247now.com/news/local/kristina-knickerbocker-enters-race-against-mike-turner-for-seat-in-congress}} {{free access}}
+
+<!--Y-->
+* {{Cite web |ref={{SfnRef|YSNews.com (Dixon), Apr 24,|2026}} |date=April 24, 2026 |last1=YSNews.com |author1-link=Yellow Springs News |last2=Dixon |first2=Reilly |title=Villager Runs for Congress |url=https://ysnews.com/news/2026/04/villager-runs-for-congress |type=online ed. of the ''[[Yellow Springs News]]'' |location=[[Yellow Springs, Ohio]]}} {{free access}}
+{{refend}}
+
+== External links ==
+{{refbegin|30em|indent=yes}}
+*{{C-SPAN|149476}}
+{{refend}}
+
+{{s-start}}
+{{s-par|us-hs}}
+{{s-bef|before=[[Mike Turner]]}}
+{{s-ttl|title=Member of the [[List of United States representatives from Ohio|U.S. House of Representatives]]<br>from [[Ohio's 10th congressional district]]|years=Taking office 2027<!-- –present -->}}
+{{s-non|reason=Elect}}<!-- {{s-inc}} -->
+{{s-end}}
+<!-- {{OH-FedRep}}
+{{Current U.S. representatives}}
+{{USCongRep-start |congresses=120th–present [[United States Congress]] |state=[[Ohio's congressional delegations|Ohio]]}}
+{{USCongRep/OH/120}}
+{{USCongRep-end}} -->
+
+{{DEFAULTSORT:Knickerbocker, Kristina}}
+[[Category:1990s births]]
+[[Category:Living people]]
+<!--Public service (politics)-->
+[[Category:21st-century American women politicians]]
+[[Category:21st-century Ohio politicians]]
+[[Category:21st-century United States representatives]]
+[[Category:Democratic Party United States representatives from Ohio]]
+[[Category:Female United States representatives]]
+[[Category:Ohio Democrats]]
+[[Category:Women in Ohio politics]]
+<!--Nurse practitioner-->
+[[Category:Nurses from Ohio]]
+[[Category:Nurse practitioners]]
+<!--Education & licensing-->
+[[Category:University of Southern California alumni]]<!--attended-->
+[[Category:Azusa Pacific University alumni]]
+[[Category:Ohio State University alumni]]
+<!--US Armed Forces-->
+[[Category:United States Air Force officers]]
+[[Category:United States Air Force personnel]]
+[[Category:Women in the United States Air Force]]
+[[Category:Military personnel from Ohio]]
+<!--Residences-->
+[[Category:People from Yellow Springs, Ohio]]
