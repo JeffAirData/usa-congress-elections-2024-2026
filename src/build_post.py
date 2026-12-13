@@ -26,7 +26,7 @@ def main() -> None:
 
 ---
 
-A eleição de meio de mandato nos EUA terminou. Atualizei a análise com o resultado final, e a reta final trouxe novidades.
+🗳️ A eleição de meio de mandato nos EUA terminou. Atualizei a análise com o resultado final, e a reta final trouxe novidades.
 
 Em 5 de novembro, {hs['n']} cadeiras da Câmara e {ss['n']} do Senado ainda estavam em aberto. Desde então:
 - Mississippi: Scott Colom venceu por cerca de 4.700 votos, oito dias depois da eleição. É o primeiro senador negro do estado desde a Reconstrução e o primeiro democrata do Mississippi eleito senador desde 1982.
@@ -58,7 +58,7 @@ Código e dados: {CODE}
 
 ---
 
-The U.S. midterms are over. I updated the analysis with the final results, and the last stretch brought news.
+🗳️ The U.S. midterms are over. I updated the analysis with the final results, and the last stretch brought news.
 
 On November 5, {hs['n']} House seats and {ss['n']} Senate races were still uncalled. Since then:
 - Mississippi: Scott Colom won by about 4,700 votes, eight days after the election. He is the state's first Black senator since Reconstruction and the first Mississippi Democrat elected to the Senate since 1982.

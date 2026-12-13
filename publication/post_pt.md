@@ -2,7 +2,7 @@ Imagens: `docs/pt/img/01_nacional.png` a `07_mulheres_partido.png` (carrossel).
 
 ---
 
-A eleição de meio de mandato nos EUA terminou. Atualizei a análise com o resultado final, e a reta final trouxe novidades.
+🗳️ A eleição de meio de mandato nos EUA terminou. Atualizei a análise com o resultado final, e a reta final trouxe novidades.
 
 Em 5 de novembro, 43 cadeiras da Câmara e 3 do Senado ainda estavam em aberto. Desde então:
 - Mississippi: Scott Colom venceu por cerca de 4.700 votos, oito dias depois da eleição. É o primeiro senador negro do estado desde a Reconstrução e o primeiro democrata do Mississippi eleito senador desde 1982.

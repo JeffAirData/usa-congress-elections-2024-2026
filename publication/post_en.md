@@ -2,7 +2,7 @@ Images: `docs/img/01_nacional.png` to `07_mulheres_partido.png` (carousel).
 
 ---
 
-The U.S. midterms are over. I updated the analysis with the final results, and the last stretch brought news.
+🗳️ The U.S. midterms are over. I updated the analysis with the final results, and the last stretch brought news.
 
 On November 5, 43 House seats and 3 Senate races were still uncalled. Since then:
 - Mississippi: Scott Colom won by about 4,700 votes, eight days after the election. He is the state's first Black senator since Reconstruction and the first Mississippi Democrat elected to the Senate since 1982.
